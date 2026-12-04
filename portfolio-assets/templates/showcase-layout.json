@@ -1,0 +1,347 @@
+{
+  "viewport": {
+    "width": 2160,
+    "height": 1120
+  },
+  "screens": {
+    "monitor": {
+      "left": 80,
+      "top": 90,
+      "width": 1536,
+      "height": 864,
+      "radius": 7
+    },
+    "smartphone": {
+      "left": 1678,
+      "top": 157,
+      "width": 390,
+      "height": 844,
+      "radius": 26
+    }
+  },
+  "animation": {
+    "holdSeconds": 3,
+    "transitionSeconds": 0.6,
+    "fps": 30,
+    "states": [
+      "01-hero",
+      "02-hero-transition",
+      "08-hero-result",
+      "10-about",
+      "12-services",
+      "17-gallery-lightbox",
+      "19-professionals",
+      "23-booking",
+      "24-service-selection",
+      "27-professional-selection",
+      "28-calendar",
+      "32-time-selection",
+      "34-identification",
+      "35-booking-review",
+      "37-booking-confirmation",
+      "40-details",
+      "42-spaces",
+      "47-booking-banner",
+      "48-location",
+      "49-footer"
+    ]
+  },
+  "desktop": {
+    "origin": {
+      "left": 54,
+      "top": 64,
+      "width": 1588,
+      "height": 1056
+    },
+    "screenLeft": 26,
+    "screenTop": 26
+  },
+  "mobile": {
+    "origin": {
+      "left": 1645,
+      "top": 134,
+      "width": 456,
+      "height": 951
+    },
+    "screenLeft": 33,
+    "screenTop": 23
+  },
+  "captures": [
+    {
+      "id": "01-hero",
+      "title": "Hero após a entrada",
+      "desktop": "screenshots/desktop/blade-desktop-01-hero.png",
+      "mobile": "screenshots/mobile/blade-mobile-01-hero.png"
+    },
+    {
+      "id": "02-hero-transition",
+      "title": "Transição da máquina para a fotografia",
+      "desktop": "screenshots/desktop/blade-desktop-02-hero-transition.png",
+      "mobile": "screenshots/mobile/blade-mobile-02-hero-transition.png"
+    },
+    {
+      "id": "03-hero-front",
+      "title": "Máquina em vista frontal",
+      "desktop": "screenshots/desktop/blade-desktop-03-hero-front.png",
+      "mobile": "screenshots/mobile/blade-mobile-03-hero-front.png"
+    },
+    {
+      "id": "04-hero-side",
+      "title": "Vista lateral",
+      "desktop": "screenshots/desktop/blade-desktop-04-hero-side.png",
+      "mobile": "screenshots/mobile/blade-mobile-04-hero-side.png"
+    },
+    {
+      "id": "05-hero-close",
+      "title": "Detalhe da máquina",
+      "desktop": "screenshots/desktop/blade-desktop-05-hero-close.png",
+      "mobile": "screenshots/mobile/blade-mobile-05-hero-close.png"
+    },
+    {
+      "id": "06-hero-blade",
+      "title": "Macro da lâmina",
+      "desktop": "screenshots/desktop/blade-desktop-06-hero-blade.png",
+      "mobile": "screenshots/mobile/blade-mobile-06-hero-blade.png"
+    },
+    {
+      "id": "07-hero-haircut",
+      "title": "Execução do corte",
+      "desktop": "screenshots/desktop/blade-desktop-07-hero-haircut.png",
+      "mobile": "screenshots/mobile/blade-mobile-07-hero-haircut.png"
+    },
+    {
+      "id": "08-hero-result",
+      "title": "Resultado e assinatura",
+      "desktop": "screenshots/desktop/blade-desktop-08-hero-result.png",
+      "mobile": "screenshots/mobile/blade-mobile-08-hero-result.png"
+    },
+    {
+      "id": "10-about",
+      "title": "Apresentação da marca e salão",
+      "desktop": "screenshots/desktop/blade-desktop-10-about.png",
+      "mobile": "screenshots/mobile/blade-mobile-10-about.png"
+    },
+    {
+      "id": "12-services",
+      "title": "Catálogo, preços e duração",
+      "desktop": "screenshots/desktop/blade-desktop-12-services.png",
+      "mobile": "screenshots/mobile/blade-mobile-12-services.png"
+    },
+    {
+      "id": "13-services-cuts",
+      "title": "Corte, barba e degradê com preços e duração",
+      "desktop": "screenshots/desktop/blade-desktop-13-services-cuts.png",
+      "mobile": "screenshots/mobile/blade-mobile-13-services-cuts.png"
+    },
+    {
+      "id": "14-services-care",
+      "title": "Toalha quente e finalização",
+      "desktop": "screenshots/desktop/blade-desktop-14-services-care.png",
+      "mobile": "screenshots/mobile/blade-mobile-14-services-care.png"
+    },
+    {
+      "id": "15-gallery",
+      "title": "Galeria de cortes e estilos",
+      "desktop": "screenshots/desktop/blade-desktop-15-gallery.png",
+      "mobile": "screenshots/mobile/blade-mobile-15-gallery.png"
+    },
+    {
+      "id": "16-gallery-grid",
+      "title": "Estilos da parte inferior da galeria",
+      "desktop": "screenshots/desktop/blade-desktop-16-gallery-grid.png",
+      "mobile": "screenshots/mobile/blade-mobile-16-gallery-grid.png"
+    },
+    {
+      "id": "17-gallery-lightbox",
+      "title": "Retrato ampliado na galeria",
+      "desktop": "screenshots/desktop/blade-desktop-17-gallery-lightbox.png",
+      "mobile": "screenshots/mobile/blade-mobile-17-gallery-lightbox.png"
+    },
+    {
+      "id": "18-gallery-next",
+      "title": "Segunda foto por navegação na galeria",
+      "desktop": "screenshots/desktop/blade-desktop-18-gallery-next.png",
+      "mobile": "screenshots/mobile/blade-mobile-18-gallery-next.png"
+    },
+    {
+      "id": "19-professionals",
+      "title": "Profissionais e especialidades",
+      "desktop": "screenshots/desktop/blade-desktop-19-professionals.png",
+      "mobile": "screenshots/mobile/blade-mobile-19-professionals.png"
+    },
+    {
+      "id": "22-team-photo",
+      "title": "Retrato da equipe",
+      "desktop": "screenshots/desktop/blade-desktop-22-team-photo.png",
+      "mobile": "screenshots/mobile/blade-mobile-22-team-photo.png"
+    },
+    {
+      "id": "23-booking",
+      "title": "Agendamento e indicadores de etapa",
+      "desktop": "screenshots/desktop/blade-desktop-23-booking.png",
+      "mobile": "screenshots/mobile/blade-mobile-23-booking.png"
+    },
+    {
+      "id": "24-service-selection",
+      "title": "Serviço escolhido com preço e duração",
+      "desktop": "screenshots/desktop/blade-desktop-24-service-selection.png",
+      "mobile": "screenshots/mobile/blade-mobile-24-service-selection.png"
+    },
+    {
+      "id": "26-professional-auto",
+      "title": "Qualquer profissional disponível",
+      "desktop": "screenshots/desktop/blade-desktop-26-professional-auto.png",
+      "mobile": "screenshots/mobile/blade-mobile-26-professional-auto.png"
+    },
+    {
+      "id": "27-professional-selection",
+      "title": "Profissional escolhido",
+      "desktop": "screenshots/desktop/blade-desktop-27-professional-selection.png",
+      "mobile": "screenshots/mobile/blade-mobile-27-professional-selection.png"
+    },
+    {
+      "id": "28-calendar",
+      "title": "Calendário e dias indisponíveis",
+      "desktop": "screenshots/desktop/blade-desktop-28-calendar.png",
+      "mobile": "screenshots/mobile/blade-mobile-28-calendar.png"
+    },
+    {
+      "id": "29-calendar-next-month",
+      "title": "Navegação ao mês seguinte",
+      "desktop": "screenshots/desktop/blade-desktop-29-calendar-next-month.png",
+      "mobile": "screenshots/mobile/blade-mobile-29-calendar-next-month.png"
+    },
+    {
+      "id": "30-unavailable-times",
+      "title": "Horários bloqueados para a primeira data",
+      "desktop": "screenshots/desktop/blade-desktop-30-unavailable-times.png",
+      "mobile": "screenshots/mobile/blade-mobile-30-unavailable-times.png"
+    },
+    {
+      "id": "31-date-selection",
+      "title": "Data escolhida e disponibilidade recalculada",
+      "desktop": "screenshots/desktop/blade-desktop-31-date-selection.png",
+      "mobile": "screenshots/mobile/blade-mobile-31-date-selection.png"
+    },
+    {
+      "id": "32-time-selection",
+      "title": "Horário escolhido e horários indisponíveis",
+      "desktop": "screenshots/desktop/blade-desktop-32-time-selection.png",
+      "mobile": "screenshots/mobile/blade-mobile-32-time-selection.png"
+    },
+    {
+      "id": "33-identification-validation",
+      "title": "Validação dos dados do cliente",
+      "desktop": "screenshots/desktop/blade-desktop-33-identification-validation.png",
+      "mobile": "screenshots/mobile/blade-mobile-33-identification-validation.png"
+    },
+    {
+      "id": "34-identification",
+      "title": "Identificação preenchida com dados fictícios",
+      "desktop": "screenshots/desktop/blade-desktop-34-identification.png",
+      "mobile": "screenshots/mobile/blade-mobile-34-identification.png"
+    },
+    {
+      "id": "35-booking-review",
+      "title": "Revisão do agendamento",
+      "desktop": "screenshots/desktop/blade-desktop-35-booking-review.png",
+      "mobile": "screenshots/mobile/blade-mobile-35-booking-review.png"
+    },
+    {
+      "id": "37-booking-confirmation",
+      "title": "Confirmação com referência, data e valor",
+      "desktop": "screenshots/desktop/blade-desktop-37-booking-confirmation.png",
+      "mobile": "screenshots/mobile/blade-mobile-37-booking-confirmation.png"
+    },
+    {
+      "id": "39-booking-reset",
+      "title": "Agenda reiniciada após a confirmação",
+      "desktop": "screenshots/desktop/blade-desktop-39-booking-reset.png",
+      "mobile": "screenshots/mobile/blade-mobile-39-booking-reset.png"
+    },
+    {
+      "id": "39a-booking-barber-link",
+      "title": "Atalho da equipe com Rafael pré-selecionado",
+      "desktop": "screenshots/desktop/blade-desktop-39a-booking-barber-link.png",
+      "mobile": "screenshots/mobile/blade-mobile-39a-booking-barber-link.png"
+    },
+    {
+      "id": "39b-booking-service-link",
+      "title": "Atalho de serviço e profissional preservado",
+      "desktop": "screenshots/desktop/blade-desktop-39b-booking-service-link.png",
+      "mobile": "screenshots/mobile/blade-mobile-39b-booking-service-link.png"
+    },
+    {
+      "id": "39c-booking-occupied",
+      "title": "Horário anterior bloqueado após recarregar",
+      "desktop": "screenshots/desktop/blade-desktop-39c-booking-occupied.png",
+      "mobile": "screenshots/mobile/blade-mobile-39c-booking-occupied.png"
+    },
+    {
+      "id": "40-details",
+      "title": "Ferramentas, produtos e atendimento",
+      "desktop": "screenshots/desktop/blade-desktop-40-details.png",
+      "mobile": "screenshots/mobile/blade-mobile-40-details.png"
+    },
+    {
+      "id": "42-spaces",
+      "title": "Ambientes, recepção e estação",
+      "desktop": "screenshots/desktop/blade-desktop-42-spaces.png",
+      "mobile": "screenshots/mobile/blade-mobile-42-spaces.png"
+    },
+    {
+      "id": "44-process",
+      "title": "Como agendar em quatro passos",
+      "desktop": "screenshots/desktop/blade-desktop-44-process.png",
+      "mobile": "screenshots/mobile/blade-mobile-44-process.png"
+    },
+    {
+      "id": "45-reviews",
+      "title": "Avaliações ilustrativas",
+      "desktop": "screenshots/desktop/blade-desktop-45-reviews.png",
+      "mobile": "screenshots/mobile/blade-mobile-45-reviews.png"
+    },
+    {
+      "id": "46-faq-open",
+      "title": "Resposta sobre a escolha de barbeiro",
+      "desktop": "screenshots/desktop/blade-desktop-46-faq-open.png",
+      "mobile": "screenshots/mobile/blade-mobile-46-faq-open.png"
+    },
+    {
+      "id": "47-booking-banner",
+      "title": "Chamada final para agendar",
+      "desktop": "screenshots/desktop/blade-desktop-47-booking-banner.png",
+      "mobile": "screenshots/mobile/blade-mobile-47-booking-banner.png"
+    },
+    {
+      "id": "48-location",
+      "title": "Ribeirão Preto e Google Maps",
+      "desktop": "screenshots/desktop/blade-desktop-48-location.png",
+      "mobile": "screenshots/mobile/blade-mobile-48-location.png"
+    },
+    {
+      "id": "49-footer",
+      "title": "Rodapé, horários e acesso à política de privacidade",
+      "desktop": "screenshots/desktop/blade-desktop-49-footer.png",
+      "mobile": "screenshots/mobile/blade-mobile-49-footer.png"
+    },
+    {
+      "id": "50-privacy",
+      "title": "Página de política de privacidade",
+      "desktop": "screenshots/desktop/blade-desktop-50-privacy.png",
+      "mobile": "screenshots/mobile/blade-mobile-50-privacy.png"
+    },
+    {
+      "id": "51-privacy-cleared",
+      "title": "Limpeza local confirmada",
+      "desktop": "screenshots/desktop/blade-desktop-51-privacy-cleared.png",
+      "mobile": "screenshots/mobile/blade-mobile-51-privacy-cleared.png"
+    },
+    {
+      "id": "52-closing",
+      "title": "Horários e créditos da Cypher Sistemas",
+      "desktop": "screenshots/desktop/blade-desktop-52-closing.png",
+      "mobile": "screenshots/mobile/blade-mobile-52-closing.png"
+    }
+  ]
+}

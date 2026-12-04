@@ -1,0 +1,5354 @@
+{
+  "project": "blade",
+  "sampling": {
+    "fps": 30,
+    "locale": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "epoch": "2026-12-04T14:07:00-03:00"
+  },
+  "images": {
+    "desktop": {
+      "browser": "158.0.8127.107",
+      "device": "desktop",
+      "mode": "stills",
+      "width": 3840,
+      "height": 2160,
+      "fps": 30,
+      "scenes": [
+        {
+          "id": "01-hero",
+          "title": "Hero após a entrada",
+          "file": "screenshots/desktop/blade-desktop-01-hero.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 0,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3128573
+        },
+        {
+          "id": "02-hero-transition",
+          "title": "Transição da máquina para a fotografia",
+          "file": "screenshots/desktop/blade-desktop-02-hero-transition.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 697,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3439922
+        },
+        {
+          "id": "03-hero-front",
+          "title": "Máquina em vista frontal",
+          "file": "screenshots/desktop/blade-desktop-03-hero-front.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 970,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2518826
+        },
+        {
+          "id": "04-hero-side",
+          "title": "Vista lateral",
+          "file": "screenshots/desktop/blade-desktop-04-hero-side.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 1249,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2912382
+        },
+        {
+          "id": "05-hero-close",
+          "title": "Detalhe da máquina",
+          "file": "screenshots/desktop/blade-desktop-05-hero-close.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 1616,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3762756
+        },
+        {
+          "id": "06-hero-blade",
+          "title": "Macro da lâmina",
+          "file": "screenshots/desktop/blade-desktop-06-hero-blade.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 2126,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 5849277
+        },
+        {
+          "id": "07-hero-haircut",
+          "title": "Execução do corte",
+          "file": "screenshots/desktop/blade-desktop-07-hero-haircut.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 2586,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 5125813
+        },
+        {
+          "id": "08-hero-result",
+          "title": "Resultado e assinatura",
+          "file": "screenshots/desktop/blade-desktop-08-hero-result.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 3402,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3534924
+        },
+        {
+          "id": "10-about",
+          "title": "Apresentação da marca e salão",
+          "file": "screenshots/desktop/blade-desktop-10-about.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 4510,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1864895
+        },
+        {
+          "id": "12-services",
+          "title": "Catálogo, preços e duração",
+          "file": "screenshots/desktop/blade-desktop-12-services.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 5420,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3293172
+        },
+        {
+          "id": "13-services-cuts",
+          "title": "Corte, barba e degradê com preços e duração",
+          "file": "screenshots/desktop/blade-desktop-13-services-cuts.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 5702,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3430571
+        },
+        {
+          "id": "14-services-care",
+          "title": "Toalha quente e finalização",
+          "file": "screenshots/desktop/blade-desktop-14-services-care.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 6627,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3258876
+        },
+        {
+          "id": "15-gallery",
+          "title": "Galeria de cortes e estilos",
+          "file": "screenshots/desktop/blade-desktop-15-gallery.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 7781,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 3066664
+        },
+        {
+          "id": "16-gallery-grid",
+          "title": "Estilos da parte inferior da galeria",
+          "file": "screenshots/desktop/blade-desktop-16-gallery-grid.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 8567,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2357781
+        },
+        {
+          "id": "17-gallery-lightbox",
+          "title": "Retrato ampliado na galeria",
+          "file": "screenshots/desktop/blade-desktop-17-gallery-lightbox.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 7758,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1863865
+        },
+        {
+          "id": "18-gallery-next",
+          "title": "Segunda foto por navegação na galeria",
+          "file": "screenshots/desktop/blade-desktop-18-gallery-next.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 7758,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1870246
+        },
+        {
+          "id": "19-professionals",
+          "title": "Profissionais e especialidades",
+          "file": "screenshots/desktop/blade-desktop-19-professionals.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 9346,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2829025
+        },
+        {
+          "id": "22-team-photo",
+          "title": "Retrato da equipe",
+          "file": "screenshots/desktop/blade-desktop-22-team-photo.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 10469,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2435739
+        },
+        {
+          "id": "23-booking",
+          "title": "Agendamento e indicadores de etapa",
+          "file": "screenshots/desktop/blade-desktop-23-booking.png",
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": null,
+          "scroll": 11750,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 228385
+        },
+        {
+          "id": "24-service-selection",
+          "title": "Serviço escolhido com preço e duração",
+          "file": "screenshots/desktop/blade-desktop-24-service-selection.png",
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": null,
+          "scroll": 11750,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 229902
+        },
+        {
+          "id": "26-professional-auto",
+          "title": "Qualquer profissional disponível",
+          "file": "screenshots/desktop/blade-desktop-26-professional-auto.png",
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 162635
+        },
+        {
+          "id": "27-professional-selection",
+          "title": "Profissional escolhido",
+          "file": "screenshots/desktop/blade-desktop-27-professional-selection.png",
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 162369
+        },
+        {
+          "id": "28-calendar",
+          "title": "Calendário e dias indisponíveis",
+          "file": "screenshots/desktop/blade-desktop-28-calendar.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 66333
+        },
+        {
+          "id": "29-calendar-next-month",
+          "title": "Navegação ao mês seguinte",
+          "file": "screenshots/desktop/blade-desktop-29-calendar-next-month.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 65715
+        },
+        {
+          "id": "30-unavailable-times",
+          "title": "Horários bloqueados para a primeira data",
+          "file": "screenshots/desktop/blade-desktop-30-unavailable-times.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 73780
+        },
+        {
+          "id": "31-date-selection",
+          "title": "Data escolhida e disponibilidade recalculada",
+          "file": "screenshots/desktop/blade-desktop-31-date-selection.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 72191
+        },
+        {
+          "id": "32-time-selection",
+          "title": "Horário escolhido e horários indisponíveis",
+          "file": "screenshots/desktop/blade-desktop-32-time-selection.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 72903
+        },
+        {
+          "id": "33-identification-validation",
+          "title": "Validação dos dados do cliente",
+          "file": "screenshots/desktop/blade-desktop-33-identification-validation.png",
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 66000
+        },
+        {
+          "id": "34-identification",
+          "title": "Identificação preenchida com dados fictícios",
+          "file": "screenshots/desktop/blade-desktop-34-identification.png",
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 66501
+        },
+        {
+          "id": "35-booking-review",
+          "title": "Revisão do agendamento",
+          "file": "screenshots/desktop/blade-desktop-35-booking-review.png",
+          "url": "/#agendamento",
+          "chapter": "07-review",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 65773
+        },
+        {
+          "id": "37-booking-confirmation",
+          "title": "Confirmação com referência, data e valor",
+          "file": "screenshots/desktop/blade-desktop-37-booking-confirmation.png",
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 66964
+        },
+        {
+          "id": "39-booking-reset",
+          "title": "Agenda reiniciada após a confirmação",
+          "file": "screenshots/desktop/blade-desktop-39-booking-reset.png",
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 229958
+        },
+        {
+          "id": "39a-booking-barber-link",
+          "title": "Atalho da equipe com Rafael pré-selecionado",
+          "file": "screenshots/desktop/blade-desktop-39a-booking-barber-link.png",
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": null,
+          "scroll": 11750,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 125412
+        },
+        {
+          "id": "39b-booking-service-link",
+          "title": "Atalho de serviço e profissional preservado",
+          "file": "screenshots/desktop/blade-desktop-39b-booking-service-link.png",
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 162370
+        },
+        {
+          "id": "39c-booking-occupied",
+          "title": "Horário anterior bloqueado após recarregar",
+          "file": "screenshots/desktop/blade-desktop-39c-booking-occupied.png",
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": null,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 71974
+        },
+        {
+          "id": "40-details",
+          "title": "Ferramentas, produtos e atendimento",
+          "file": "screenshots/desktop/blade-desktop-40-details.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 12608,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2490797
+        },
+        {
+          "id": "42-spaces",
+          "title": "Ambientes, recepção e estação",
+          "file": "screenshots/desktop/blade-desktop-42-spaces.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 13757,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2614119
+        },
+        {
+          "id": "44-process",
+          "title": "Como agendar em quatro passos",
+          "file": "screenshots/desktop/blade-desktop-44-process.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 14851,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 134272
+        },
+        {
+          "id": "45-reviews",
+          "title": "Avaliações ilustrativas",
+          "file": "screenshots/desktop/blade-desktop-45-reviews.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 15509,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 130040
+        },
+        {
+          "id": "46-faq-open",
+          "title": "Resposta sobre a escolha de barbeiro",
+          "file": "screenshots/desktop/blade-desktop-46-faq-open.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 16254,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1280699
+        },
+        {
+          "id": "47-booking-banner",
+          "title": "Chamada final para agendar",
+          "file": "screenshots/desktop/blade-desktop-47-booking-banner.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 16906,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 2688331
+        },
+        {
+          "id": "48-location",
+          "title": "Ribeirão Preto e Google Maps",
+          "file": "screenshots/desktop/blade-desktop-48-location.png",
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": null,
+          "scroll": 17660,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1634413
+        },
+        {
+          "id": "49-footer",
+          "title": "Rodapé, horários e acesso à política de privacidade",
+          "file": "screenshots/desktop/blade-desktop-49-footer.png",
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": null,
+          "scroll": 18043,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1503989
+        },
+        {
+          "id": "50-privacy",
+          "title": "Página de política de privacidade",
+          "file": "screenshots/desktop/blade-desktop-50-privacy.png",
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": null,
+          "scroll": 0,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 100205
+        },
+        {
+          "id": "51-privacy-cleared",
+          "title": "Limpeza local confirmada",
+          "file": "screenshots/desktop/blade-desktop-51-privacy-cleared.png",
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": null,
+          "scroll": 1088,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 90557
+        },
+        {
+          "id": "52-closing",
+          "title": "Horários e créditos da Cypher Sistemas",
+          "file": "screenshots/desktop/blade-desktop-52-closing.png",
+          "url": "/#localizacao",
+          "chapter": "12-closing",
+          "frame": null,
+          "scroll": 18043,
+          "viewport": [
+            1920,
+            1080,
+            2
+          ],
+          "bytes": 1503543
+        }
+      ],
+      "chapters": [
+        {
+          "id": "01-cinema",
+          "title": "Entrada e sequência cinematográfica",
+          "frames": 0
+        },
+        {
+          "id": "02-commercial",
+          "title": "A BLADE, catálogo, galeria e profissionais",
+          "frames": 0
+        },
+        {
+          "id": "03-services",
+          "title": "Acesso e seleção de serviço",
+          "frames": 0
+        },
+        {
+          "id": "04-professional",
+          "title": "Escolha de profissional e seleção automática",
+          "frames": 0
+        },
+        {
+          "id": "05-calendar",
+          "title": "Calendário, disponibilidade e horário",
+          "frames": 0
+        },
+        {
+          "id": "06-identification",
+          "title": "Identificação, validação e preenchimento",
+          "frames": 0
+        },
+        {
+          "id": "07-review",
+          "title": "Revisão, retorno e preservação das seleções",
+          "frames": 0
+        },
+        {
+          "id": "08-confirmation",
+          "title": "Confirmação da simulação",
+          "frames": 0
+        },
+        {
+          "id": "08b-occupancy",
+          "title": "Atalhos de agendamento e ocupação após recarregar",
+          "frames": 0
+        },
+        {
+          "id": "09-experience",
+          "title": "Diferenciais, ambientes, funcionamento, avaliações e FAQ",
+          "frames": 0
+        },
+        {
+          "id": "10-location",
+          "title": "Localização, horários e rodapé",
+          "frames": 0
+        },
+        {
+          "id": "11-privacy",
+          "title": "Política de privacidade e limpeza da ocupação local",
+          "frames": 0
+        },
+        {
+          "id": "12-closing",
+          "title": "Retorno à BLADE e encerramento",
+          "frames": 0
+        }
+      ],
+      "checks": [
+        {
+          "name": "Fontes Inter e Barlow Condensed carregadas",
+          "value": true
+        },
+        {
+          "name": "Viewport sem overflow horizontal",
+          "value": true
+        },
+        {
+          "name": "Fotos responsivas e movimento ativo",
+          "value": true
+        },
+        {
+          "name": "Entrada do texto de abertura",
+          "value": true
+        },
+        {
+          "name": "Movimento de flutuação do Hero",
+          "value": true
+        },
+        {
+          "name": "ScrollTrigger percorre as camadas e revela a frase final",
+          "value": true
+        },
+        {
+          "name": "Galeria ampliada aberta",
+          "value": true
+        },
+        {
+          "name": "Foto seguinte na galeria",
+          "value": true
+        },
+        {
+          "name": "Lightbox fechado",
+          "value": true
+        },
+        {
+          "name": "CTA abre o agendamento",
+          "value": true
+        },
+        {
+          "name": "Corte masculino selecionado",
+          "value": true
+        },
+        {
+          "name": "Corte + barba substitui a seleção anterior",
+          "value": true
+        },
+        {
+          "name": "Preço e duração atualizados para R$ 75 e 60 min",
+          "value": true
+        },
+        {
+          "name": "Opção de qualquer profissional",
+          "value": true
+        },
+        {
+          "name": "Rafael e especialidade selecionados",
+          "value": true
+        },
+        {
+          "name": "Domingo está desabilitado",
+          "value": true
+        },
+        {
+          "name": "Mês seguinte no calendário",
+          "value": true
+        },
+        {
+          "name": "Horário passado indisponível",
+          "value": true
+        },
+        {
+          "name": "Data de sábado selecionada",
+          "value": true
+        },
+        {
+          "name": "Horários recalculados para o sábado",
+          "value": true
+        },
+        {
+          "name": "Horário de Brasília: 09:00",
+          "value": true
+        },
+        {
+          "name": "Validação de nome e telefone",
+          "value": true
+        },
+        {
+          "name": "Revisão de cliente, data, preço e profissional",
+          "value": true
+        },
+        {
+          "name": "Nome preservado ao voltar",
+          "value": true
+        },
+        {
+          "name": "Referência e confirmação demonstrativa",
+          "value": true
+        },
+        {
+          "name": "Persistência local limitada aos quatro campos de ocupação",
+          "value": true
+        },
+        {
+          "name": "Nova simulação reinicia o formulário",
+          "value": true
+        },
+        {
+          "name": "Atalho da equipe preenche Rafael no resumo",
+          "value": true
+        },
+        {
+          "name": "Atalho do catálogo preenche Corte + barba e avança à equipe",
+          "value": true
+        },
+        {
+          "name": "Ocupação reaparece após recarregar, com o horário desabilitado",
+          "value": true
+        },
+        {
+          "name": "Accordion FAQ expandido",
+          "value": true
+        },
+        {
+          "name": "Accordion FAQ recolhido",
+          "value": true
+        },
+        {
+          "name": "Iframe aponta para o mapa original de Ribeirão Preto",
+          "value": true
+        },
+        {
+          "name": "Rodapé contém identificação da Cypher",
+          "value": true
+        },
+        {
+          "name": "Ocupação removida e estado de sucesso anunciado",
+          "value": true
+        }
+      ],
+      "errors": [],
+      "maps": []
+    },
+    "mobile": {
+      "browser": "158.0.8127.107",
+      "device": "mobile",
+      "mode": "stills",
+      "width": 1170,
+      "height": 2532,
+      "fps": 30,
+      "scenes": [
+        {
+          "id": "01-hero",
+          "title": "Hero após a entrada",
+          "file": "screenshots/mobile/blade-mobile-01-hero.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 0,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1172978
+        },
+        {
+          "id": "02-hero-transition",
+          "title": "Transição da máquina para a fotografia",
+          "file": "screenshots/mobile/blade-mobile-02-hero-transition.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 389,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1524267
+        },
+        {
+          "id": "03-hero-front",
+          "title": "Máquina em vista frontal",
+          "file": "screenshots/mobile/blade-mobile-03-hero-front.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 541,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1307741
+        },
+        {
+          "id": "04-hero-side",
+          "title": "Vista lateral",
+          "file": "screenshots/mobile/blade-mobile-04-hero-side.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 697,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1765198
+        },
+        {
+          "id": "05-hero-close",
+          "title": "Detalhe da máquina",
+          "file": "screenshots/mobile/blade-mobile-05-hero-close.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 902,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 2226144
+        },
+        {
+          "id": "06-hero-blade",
+          "title": "Macro da lâmina",
+          "file": "screenshots/mobile/blade-mobile-06-hero-blade.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 1187,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 2477955
+        },
+        {
+          "id": "07-hero-haircut",
+          "title": "Execução do corte",
+          "file": "screenshots/mobile/blade-mobile-07-hero-haircut.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 1443,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 2188435
+        },
+        {
+          "id": "08-hero-result",
+          "title": "Resultado e assinatura",
+          "file": "screenshots/mobile/blade-mobile-08-hero-result.png",
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": null,
+          "scroll": 1899,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1225153
+        },
+        {
+          "id": "09-mobile-menu",
+          "title": "Menu mobile aberto",
+          "file": "screenshots/mobile/blade-mobile-09-mobile-menu.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 1899,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 566404
+        },
+        {
+          "id": "10-about",
+          "title": "Apresentação da marca e salão",
+          "file": "screenshots/mobile/blade-mobile-10-about.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 2722,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1004468
+        },
+        {
+          "id": "11-about-copy",
+          "title": "Identidade e proposta da barbearia",
+          "file": "screenshots/mobile/blade-mobile-11-about-copy.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 3018,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 100621
+        },
+        {
+          "id": "12-services",
+          "title": "Catálogo, preços e duração",
+          "file": "screenshots/mobile/blade-mobile-12-services.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 3639,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1491379
+        },
+        {
+          "id": "13-services-cuts",
+          "title": "Corte degradê e Corte + barba",
+          "file": "screenshots/mobile/blade-mobile-13-services-cuts.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 5260,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1367218
+        },
+        {
+          "id": "14-services-care",
+          "title": "Toalha quente e finalização",
+          "file": "screenshots/mobile/blade-mobile-14-services-care.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 6697,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1406332
+        },
+        {
+          "id": "15-gallery",
+          "title": "Galeria de cortes e estilos",
+          "file": "screenshots/mobile/blade-mobile-15-gallery.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 8258,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1718854
+        },
+        {
+          "id": "16-gallery-grid",
+          "title": "Estilos da parte inferior da galeria",
+          "file": "screenshots/mobile/blade-mobile-16-gallery-grid.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 8647,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1373997
+        },
+        {
+          "id": "17-gallery-lightbox",
+          "title": "Retrato ampliado na galeria",
+          "file": "screenshots/mobile/blade-mobile-17-gallery-lightbox.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 8178,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 983055
+        },
+        {
+          "id": "18-gallery-next",
+          "title": "Segunda foto por navegação na galeria",
+          "file": "screenshots/mobile/blade-mobile-18-gallery-next.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 8178,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 979486
+        },
+        {
+          "id": "19-professionals",
+          "title": "Profissionais e especialidades",
+          "file": "screenshots/mobile/blade-mobile-19-professionals.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 9241,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1281527
+        },
+        {
+          "id": "20-team-lucas",
+          "title": "Lucas e estilos modernos",
+          "file": "screenshots/mobile/blade-mobile-20-team-lucas.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 9919,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1501810
+        },
+        {
+          "id": "21-team-andre",
+          "title": "André, barba e acabamento",
+          "file": "screenshots/mobile/blade-mobile-21-team-andre.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 10438,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1657046
+        },
+        {
+          "id": "22-team-photo",
+          "title": "Retrato da equipe",
+          "file": "screenshots/mobile/blade-mobile-22-team-photo.png",
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": null,
+          "scroll": 10978,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 753934
+        },
+        {
+          "id": "23-booking",
+          "title": "Agendamento e indicadores de etapa",
+          "file": "screenshots/mobile/blade-mobile-23-booking.png",
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 318219
+        },
+        {
+          "id": "24-service-selection",
+          "title": "Serviço escolhido com preço e duração",
+          "file": "screenshots/mobile/blade-mobile-24-service-selection.png",
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": null,
+          "scroll": 11913,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 237945
+        },
+        {
+          "id": "25-mobile-summary",
+          "title": "Resumo responsivo e valor total",
+          "file": "screenshots/mobile/blade-mobile-25-mobile-summary.png",
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": null,
+          "scroll": 12290,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 73974
+        },
+        {
+          "id": "26-professional-auto",
+          "title": "Qualquer profissional disponível",
+          "file": "screenshots/mobile/blade-mobile-26-professional-auto.png",
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 183471
+        },
+        {
+          "id": "27-professional-selection",
+          "title": "Profissional escolhido",
+          "file": "screenshots/mobile/blade-mobile-27-professional-selection.png",
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 183451
+        },
+        {
+          "id": "28-calendar",
+          "title": "Calendário e dias indisponíveis",
+          "file": "screenshots/mobile/blade-mobile-28-calendar.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 51323
+        },
+        {
+          "id": "29-calendar-next-month",
+          "title": "Navegação ao mês seguinte",
+          "file": "screenshots/mobile/blade-mobile-29-calendar-next-month.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 49383
+        },
+        {
+          "id": "30-unavailable-times",
+          "title": "Horários bloqueados para a primeira data",
+          "file": "screenshots/mobile/blade-mobile-30-unavailable-times.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 12024,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 46082
+        },
+        {
+          "id": "31-date-selection",
+          "title": "Data escolhida e disponibilidade recalculada",
+          "file": "screenshots/mobile/blade-mobile-31-date-selection.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 11597,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 52521
+        },
+        {
+          "id": "32-time-selection",
+          "title": "Horário escolhido e horários indisponíveis",
+          "file": "screenshots/mobile/blade-mobile-32-time-selection.png",
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": null,
+          "scroll": 12004,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 45789
+        },
+        {
+          "id": "33-identification-validation",
+          "title": "Validação dos dados do cliente",
+          "file": "screenshots/mobile/blade-mobile-33-identification-validation.png",
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 50156
+        },
+        {
+          "id": "34-identification",
+          "title": "Identificação preenchida com dados fictícios",
+          "file": "screenshots/mobile/blade-mobile-34-identification.png",
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 51938
+        },
+        {
+          "id": "35-booking-review",
+          "title": "Revisão do agendamento",
+          "file": "screenshots/mobile/blade-mobile-35-booking-review.png",
+          "url": "/#agendamento",
+          "chapter": "07-review",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 49924
+        },
+        {
+          "id": "36-review-client",
+          "title": "Identificação e observações na revisão",
+          "file": "screenshots/mobile/blade-mobile-36-review-client.png",
+          "url": "/#agendamento",
+          "chapter": "07-review",
+          "frame": null,
+          "scroll": 12001,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 44475
+        },
+        {
+          "id": "37-booking-confirmation",
+          "title": "Confirmação com referência, data e valor",
+          "file": "screenshots/mobile/blade-mobile-37-booking-confirmation.png",
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 50149
+        },
+        {
+          "id": "38-confirmation-actions",
+          "title": "Nova simulação e estado do WhatsApp",
+          "file": "screenshots/mobile/blade-mobile-38-confirmation-actions.png",
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": null,
+          "scroll": 12067,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 42226
+        },
+        {
+          "id": "39-booking-reset",
+          "title": "Agenda reiniciada após a confirmação",
+          "file": "screenshots/mobile/blade-mobile-39-booking-reset.png",
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 318219
+        },
+        {
+          "id": "39a-booking-barber-link",
+          "title": "Atalho da equipe com Rafael pré-selecionado",
+          "file": "screenshots/mobile/blade-mobile-39a-booking-barber-link.png",
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": null,
+          "scroll": 12268,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 42508
+        },
+        {
+          "id": "39b-booking-service-link",
+          "title": "Atalho de serviço e profissional preservado",
+          "file": "screenshots/mobile/blade-mobile-39b-booking-service-link.png",
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": null,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 183451
+        },
+        {
+          "id": "39c-booking-occupied",
+          "title": "Horário anterior bloqueado após recarregar",
+          "file": "screenshots/mobile/blade-mobile-39c-booking-occupied.png",
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": null,
+          "scroll": 12026,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 46162
+        },
+        {
+          "id": "40-details",
+          "title": "Ferramentas, produtos e atendimento",
+          "file": "screenshots/mobile/blade-mobile-40-details.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 12850,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1932662
+        },
+        {
+          "id": "41-details-chair",
+          "title": "Cadeira e atendimento personalizado",
+          "file": "screenshots/mobile/blade-mobile-41-details-chair.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 13741,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 932899
+        },
+        {
+          "id": "42-spaces",
+          "title": "Ambientes, recepção e estação",
+          "file": "screenshots/mobile/blade-mobile-42-spaces.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 14247,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 1450928
+        },
+        {
+          "id": "43-spaces-facade",
+          "title": "Fachada da barbearia",
+          "file": "screenshots/mobile/blade-mobile-43-spaces-facade.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 14705,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 764256
+        },
+        {
+          "id": "44-process",
+          "title": "Como agendar em quatro passos",
+          "file": "screenshots/mobile/blade-mobile-44-process.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 15015,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 57274
+        },
+        {
+          "id": "45-reviews",
+          "title": "Avaliações ilustrativas",
+          "file": "screenshots/mobile/blade-mobile-45-reviews.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 15545,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 42798
+        },
+        {
+          "id": "46-faq-open",
+          "title": "Resposta sobre a escolha de barbeiro",
+          "file": "screenshots/mobile/blade-mobile-46-faq-open.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 16286,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 82202
+        },
+        {
+          "id": "47-booking-banner",
+          "title": "Chamada final para agendar",
+          "file": "screenshots/mobile/blade-mobile-47-booking-banner.png",
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": null,
+          "scroll": 17005,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 787147
+        },
+        {
+          "id": "48-location",
+          "title": "Ribeirão Preto e Google Maps",
+          "file": "screenshots/mobile/blade-mobile-48-location.png",
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": null,
+          "scroll": 17614,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 602976
+        },
+        {
+          "id": "49-footer",
+          "title": "Rodapé, horários e acesso à política de privacidade",
+          "file": "screenshots/mobile/blade-mobile-49-footer.png",
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": null,
+          "scroll": 18442,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 47785
+        },
+        {
+          "id": "50-privacy",
+          "title": "Página de política de privacidade",
+          "file": "screenshots/mobile/blade-mobile-50-privacy.png",
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": null,
+          "scroll": 0,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 72375
+        },
+        {
+          "id": "51-privacy-cleared",
+          "title": "Limpeza local confirmada",
+          "file": "screenshots/mobile/blade-mobile-51-privacy-cleared.png",
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": null,
+          "scroll": 1978,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 61367
+        },
+        {
+          "id": "52-closing",
+          "title": "Horários e créditos da Cypher Sistemas",
+          "file": "screenshots/mobile/blade-mobile-52-closing.png",
+          "url": "/#localizacao",
+          "chapter": "12-closing",
+          "frame": null,
+          "scroll": 18442,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "bytes": 47785
+        }
+      ],
+      "chapters": [
+        {
+          "id": "01-cinema",
+          "title": "Entrada e sequência cinematográfica",
+          "frames": 0
+        },
+        {
+          "id": "02-commercial",
+          "title": "A BLADE, catálogo, galeria e profissionais",
+          "frames": 0
+        },
+        {
+          "id": "03-services",
+          "title": "Acesso e seleção de serviço",
+          "frames": 0
+        },
+        {
+          "id": "04-professional",
+          "title": "Escolha de profissional e seleção automática",
+          "frames": 0
+        },
+        {
+          "id": "05-calendar",
+          "title": "Calendário, disponibilidade e horário",
+          "frames": 0
+        },
+        {
+          "id": "06-identification",
+          "title": "Identificação, validação e preenchimento",
+          "frames": 0
+        },
+        {
+          "id": "07-review",
+          "title": "Revisão, retorno e preservação das seleções",
+          "frames": 0
+        },
+        {
+          "id": "08-confirmation",
+          "title": "Confirmação da simulação",
+          "frames": 0
+        },
+        {
+          "id": "08b-occupancy",
+          "title": "Atalhos de agendamento e ocupação após recarregar",
+          "frames": 0
+        },
+        {
+          "id": "09-experience",
+          "title": "Diferenciais, ambientes, funcionamento, avaliações e FAQ",
+          "frames": 0
+        },
+        {
+          "id": "10-location",
+          "title": "Localização, horários e rodapé",
+          "frames": 0
+        },
+        {
+          "id": "11-privacy",
+          "title": "Política de privacidade e limpeza da ocupação local",
+          "frames": 0
+        },
+        {
+          "id": "12-closing",
+          "title": "Retorno à BLADE e encerramento",
+          "frames": 0
+        }
+      ],
+      "checks": [
+        {
+          "name": "Fontes Inter e Barlow Condensed carregadas",
+          "value": true
+        },
+        {
+          "name": "Viewport sem overflow horizontal",
+          "value": true
+        },
+        {
+          "name": "Fotos responsivas e movimento ativo",
+          "value": true
+        },
+        {
+          "name": "Entrada do texto de abertura",
+          "value": true
+        },
+        {
+          "name": "Movimento de flutuação do Hero",
+          "value": true
+        },
+        {
+          "name": "ScrollTrigger percorre as camadas e revela a frase final",
+          "value": true
+        },
+        {
+          "name": "Menu móvel aberto por toque",
+          "value": true
+        },
+        {
+          "name": "Galeria ampliada aberta",
+          "value": true
+        },
+        {
+          "name": "Foto seguinte na galeria",
+          "value": true
+        },
+        {
+          "name": "Lightbox fechado",
+          "value": true
+        },
+        {
+          "name": "CTA abre o agendamento",
+          "value": true
+        },
+        {
+          "name": "Corte masculino selecionado",
+          "value": true
+        },
+        {
+          "name": "Corte + barba substitui a seleção anterior",
+          "value": true
+        },
+        {
+          "name": "Preço e duração atualizados para R$ 75 e 60 min",
+          "value": true
+        },
+        {
+          "name": "Opção de qualquer profissional",
+          "value": true
+        },
+        {
+          "name": "Rafael e especialidade selecionados",
+          "value": true
+        },
+        {
+          "name": "Domingo está desabilitado",
+          "value": true
+        },
+        {
+          "name": "Mês seguinte no calendário",
+          "value": true
+        },
+        {
+          "name": "Horário passado indisponível",
+          "value": true
+        },
+        {
+          "name": "Data de sábado selecionada",
+          "value": true
+        },
+        {
+          "name": "Horários recalculados para o sábado",
+          "value": true
+        },
+        {
+          "name": "Horário de Brasília: 09:00",
+          "value": true
+        },
+        {
+          "name": "Validação de nome e telefone",
+          "value": true
+        },
+        {
+          "name": "Revisão de cliente, data, preço e profissional",
+          "value": true
+        },
+        {
+          "name": "Nome preservado ao voltar",
+          "value": true
+        },
+        {
+          "name": "Referência e confirmação demonstrativa",
+          "value": true
+        },
+        {
+          "name": "Persistência local limitada aos quatro campos de ocupação",
+          "value": true
+        },
+        {
+          "name": "Nova simulação reinicia o formulário",
+          "value": true
+        },
+        {
+          "name": "Atalho da equipe preenche Rafael no resumo",
+          "value": true
+        },
+        {
+          "name": "Atalho do catálogo preenche Corte + barba e avança à equipe",
+          "value": true
+        },
+        {
+          "name": "Ocupação reaparece após recarregar, com o horário desabilitado",
+          "value": true
+        },
+        {
+          "name": "Accordion FAQ expandido",
+          "value": true
+        },
+        {
+          "name": "Accordion FAQ recolhido",
+          "value": true
+        },
+        {
+          "name": "Iframe aponta para o mapa original de Ribeirão Preto",
+          "value": true
+        },
+        {
+          "name": "Rodapé contém identificação da Cypher",
+          "value": true
+        },
+        {
+          "name": "Ocupação removida e estado de sucesso anunciado",
+          "value": true
+        }
+      ],
+      "errors": [],
+      "maps": []
+    }
+  },
+  "mockups": [
+    {
+      "id": "01-hero",
+      "path": "mockups/combined/blade-showcase-01-hero.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1497076
+    },
+    {
+      "id": "02-hero-transition",
+      "path": "mockups/combined/blade-showcase-02-hero-transition.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1692273
+    },
+    {
+      "id": "03-hero-front",
+      "path": "mockups/combined/blade-showcase-03-hero-front.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1537509
+    },
+    {
+      "id": "04-hero-side",
+      "path": "mockups/combined/blade-showcase-04-hero-side.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1751421
+    },
+    {
+      "id": "05-hero-close",
+      "path": "mockups/combined/blade-showcase-05-hero-close.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 2160957
+    },
+    {
+      "id": "06-hero-blade",
+      "path": "mockups/combined/blade-showcase-06-hero-blade.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 3074678
+    },
+    {
+      "id": "07-hero-haircut",
+      "path": "mockups/combined/blade-showcase-07-hero-haircut.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 3095500
+    },
+    {
+      "id": "08-hero-result",
+      "path": "mockups/combined/blade-showcase-08-hero-result.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1810686
+    },
+    {
+      "id": "10-about",
+      "path": "mockups/combined/blade-showcase-10-about.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1196420
+    },
+    {
+      "id": "12-services",
+      "path": "mockups/combined/blade-showcase-12-services.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1648049
+    },
+    {
+      "id": "13-services-cuts",
+      "path": "mockups/combined/blade-showcase-13-services-cuts.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1754343
+    },
+    {
+      "id": "14-services-care",
+      "path": "mockups/combined/blade-showcase-14-services-care.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1660910
+    },
+    {
+      "id": "15-gallery",
+      "path": "mockups/combined/blade-showcase-15-gallery.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1482618
+    },
+    {
+      "id": "16-gallery-grid",
+      "path": "mockups/combined/blade-showcase-16-gallery-grid.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1177707
+    },
+    {
+      "id": "17-gallery-lightbox",
+      "path": "mockups/combined/blade-showcase-17-gallery-lightbox.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 898217
+    },
+    {
+      "id": "18-gallery-next",
+      "path": "mockups/combined/blade-showcase-18-gallery-next.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 910346
+    },
+    {
+      "id": "19-professionals",
+      "path": "mockups/combined/blade-showcase-19-professionals.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1542653
+    },
+    {
+      "id": "22-team-photo",
+      "path": "mockups/combined/blade-showcase-22-team-photo.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1334893
+    },
+    {
+      "id": "23-booking",
+      "path": "mockups/combined/blade-showcase-23-booking.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 357813
+    },
+    {
+      "id": "24-service-selection",
+      "path": "mockups/combined/blade-showcase-24-service-selection.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 353682
+    },
+    {
+      "id": "26-professional-auto",
+      "path": "mockups/combined/blade-showcase-26-professional-auto.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 341831
+    },
+    {
+      "id": "27-professional-selection",
+      "path": "mockups/combined/blade-showcase-27-professional-selection.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 339198
+    },
+    {
+      "id": "28-calendar",
+      "path": "mockups/combined/blade-showcase-28-calendar.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 286441
+    },
+    {
+      "id": "29-calendar-next-month",
+      "path": "mockups/combined/blade-showcase-29-calendar-next-month.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 278798
+    },
+    {
+      "id": "30-unavailable-times",
+      "path": "mockups/combined/blade-showcase-30-unavailable-times.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 308967
+    },
+    {
+      "id": "31-date-selection",
+      "path": "mockups/combined/blade-showcase-31-date-selection.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 312311
+    },
+    {
+      "id": "32-time-selection",
+      "path": "mockups/combined/blade-showcase-32-time-selection.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 310734
+    },
+    {
+      "id": "33-identification-validation",
+      "path": "mockups/combined/blade-showcase-33-identification-validation.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 284526
+    },
+    {
+      "id": "34-identification",
+      "path": "mockups/combined/blade-showcase-34-identification.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 290949
+    },
+    {
+      "id": "35-booking-review",
+      "path": "mockups/combined/blade-showcase-35-booking-review.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 298934
+    },
+    {
+      "id": "37-booking-confirmation",
+      "path": "mockups/combined/blade-showcase-37-booking-confirmation.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 296455
+    },
+    {
+      "id": "39-booking-reset",
+      "path": "mockups/combined/blade-showcase-39-booking-reset.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 362349
+    },
+    {
+      "id": "39a-booking-barber-link",
+      "path": "mockups/combined/blade-showcase-39a-booking-barber-link.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 280611
+    },
+    {
+      "id": "39b-booking-service-link",
+      "path": "mockups/combined/blade-showcase-39b-booking-service-link.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 339199
+    },
+    {
+      "id": "39c-booking-occupied",
+      "path": "mockups/combined/blade-showcase-39c-booking-occupied.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 306237
+    },
+    {
+      "id": "40-details",
+      "path": "mockups/combined/blade-showcase-40-details.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1319412
+    },
+    {
+      "id": "42-spaces",
+      "path": "mockups/combined/blade-showcase-42-spaces.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1386489
+    },
+    {
+      "id": "44-process",
+      "path": "mockups/combined/blade-showcase-44-process.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 278147
+    },
+    {
+      "id": "45-reviews",
+      "path": "mockups/combined/blade-showcase-45-reviews.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 325695
+    },
+    {
+      "id": "46-faq-open",
+      "path": "mockups/combined/blade-showcase-46-faq-open.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 702517
+    },
+    {
+      "id": "47-booking-banner",
+      "path": "mockups/combined/blade-showcase-47-booking-banner.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 1302682
+    },
+    {
+      "id": "48-location",
+      "path": "mockups/combined/blade-showcase-48-location.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 851646
+    },
+    {
+      "id": "49-footer",
+      "path": "mockups/combined/blade-showcase-49-footer.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 733470
+    },
+    {
+      "id": "50-privacy",
+      "path": "mockups/combined/blade-showcase-50-privacy.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 402955
+    },
+    {
+      "id": "51-privacy-cleared",
+      "path": "mockups/combined/blade-showcase-51-privacy-cleared.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 435214
+    },
+    {
+      "id": "52-closing",
+      "path": "mockups/combined/blade-showcase-52-closing.png",
+      "width": 2160,
+      "height": 1120,
+      "alpha": true,
+      "bytes": 735262
+    },
+    {
+      "id": "01-hero",
+      "path": "mockups/desktop-only/blade-monitor-01-hero.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1095543
+    },
+    {
+      "id": "02-hero-transition",
+      "path": "mockups/desktop-only/blade-monitor-02-hero-transition.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1236378
+    },
+    {
+      "id": "03-hero-front",
+      "path": "mockups/desktop-only/blade-monitor-03-hero-front.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1084234
+    },
+    {
+      "id": "04-hero-side",
+      "path": "mockups/desktop-only/blade-monitor-04-hero-side.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1188100
+    },
+    {
+      "id": "05-hero-close",
+      "path": "mockups/desktop-only/blade-monitor-05-hero-close.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1493542
+    },
+    {
+      "id": "06-hero-blade",
+      "path": "mockups/desktop-only/blade-monitor-06-hero-blade.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 2307563
+    },
+    {
+      "id": "07-hero-haircut",
+      "path": "mockups/desktop-only/blade-monitor-07-hero-haircut.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 2343090
+    },
+    {
+      "id": "08-hero-result",
+      "path": "mockups/desktop-only/blade-monitor-08-hero-result.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1312920
+    },
+    {
+      "id": "10-about",
+      "path": "mockups/desktop-only/blade-monitor-10-about.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 823240
+    },
+    {
+      "id": "12-services",
+      "path": "mockups/desktop-only/blade-monitor-12-services.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1210701
+    },
+    {
+      "id": "13-services-cuts",
+      "path": "mockups/desktop-only/blade-monitor-13-services-cuts.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1280002
+    },
+    {
+      "id": "14-services-care",
+      "path": "mockups/desktop-only/blade-monitor-14-services-care.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1194548
+    },
+    {
+      "id": "15-gallery",
+      "path": "mockups/desktop-only/blade-monitor-15-gallery.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1021119
+    },
+    {
+      "id": "16-gallery-grid",
+      "path": "mockups/desktop-only/blade-monitor-16-gallery-grid.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 794579
+    },
+    {
+      "id": "17-gallery-lightbox",
+      "path": "mockups/desktop-only/blade-monitor-17-gallery-lightbox.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 602623
+    },
+    {
+      "id": "18-gallery-next",
+      "path": "mockups/desktop-only/blade-monitor-18-gallery-next.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 609917
+    },
+    {
+      "id": "19-professionals",
+      "path": "mockups/desktop-only/blade-monitor-19-professionals.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1084181
+    },
+    {
+      "id": "22-team-photo",
+      "path": "mockups/desktop-only/blade-monitor-22-team-photo.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 1050633
+    },
+    {
+      "id": "23-booking",
+      "path": "mockups/desktop-only/blade-monitor-23-booking.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 196514
+    },
+    {
+      "id": "24-service-selection",
+      "path": "mockups/desktop-only/blade-monitor-24-service-selection.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 202194
+    },
+    {
+      "id": "26-professional-auto",
+      "path": "mockups/desktop-only/blade-monitor-26-professional-auto.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 196245
+    },
+    {
+      "id": "27-professional-selection",
+      "path": "mockups/desktop-only/blade-monitor-27-professional-selection.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 193410
+    },
+    {
+      "id": "28-calendar",
+      "path": "mockups/desktop-only/blade-monitor-28-calendar.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 166407
+    },
+    {
+      "id": "29-calendar-next-month",
+      "path": "mockups/desktop-only/blade-monitor-29-calendar-next-month.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 162913
+    },
+    {
+      "id": "30-unavailable-times",
+      "path": "mockups/desktop-only/blade-monitor-30-unavailable-times.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 188602
+    },
+    {
+      "id": "31-date-selection",
+      "path": "mockups/desktop-only/blade-monitor-31-date-selection.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 184619
+    },
+    {
+      "id": "32-time-selection",
+      "path": "mockups/desktop-only/blade-monitor-32-time-selection.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 186888
+    },
+    {
+      "id": "33-identification-validation",
+      "path": "mockups/desktop-only/blade-monitor-33-identification-validation.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 168870
+    },
+    {
+      "id": "34-identification",
+      "path": "mockups/desktop-only/blade-monitor-34-identification.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 170473
+    },
+    {
+      "id": "35-booking-review",
+      "path": "mockups/desktop-only/blade-monitor-35-booking-review.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 175184
+    },
+    {
+      "id": "37-booking-confirmation",
+      "path": "mockups/desktop-only/blade-monitor-37-booking-confirmation.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 171321
+    },
+    {
+      "id": "39-booking-reset",
+      "path": "mockups/desktop-only/blade-monitor-39-booking-reset.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 200479
+    },
+    {
+      "id": "39a-booking-barber-link",
+      "path": "mockups/desktop-only/blade-monitor-39a-booking-barber-link.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 173674
+    },
+    {
+      "id": "39b-booking-service-link",
+      "path": "mockups/desktop-only/blade-monitor-39b-booking-service-link.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 193409
+    },
+    {
+      "id": "39c-booking-occupied",
+      "path": "mockups/desktop-only/blade-monitor-39c-booking-occupied.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 184069
+    },
+    {
+      "id": "40-details",
+      "path": "mockups/desktop-only/blade-monitor-40-details.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 824372
+    },
+    {
+      "id": "42-spaces",
+      "path": "mockups/desktop-only/blade-monitor-42-spaces.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 958937
+    },
+    {
+      "id": "44-process",
+      "path": "mockups/desktop-only/blade-monitor-44-process.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 154932
+    },
+    {
+      "id": "45-reviews",
+      "path": "mockups/desktop-only/blade-monitor-45-reviews.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 199898
+    },
+    {
+      "id": "46-faq-open",
+      "path": "mockups/desktop-only/blade-monitor-46-faq-open.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 555113
+    },
+    {
+      "id": "47-booking-banner",
+      "path": "mockups/desktop-only/blade-monitor-47-booking-banner.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 956533
+    },
+    {
+      "id": "48-location",
+      "path": "mockups/desktop-only/blade-monitor-48-location.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 611468
+    },
+    {
+      "id": "49-footer",
+      "path": "mockups/desktop-only/blade-monitor-49-footer.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 595043
+    },
+    {
+      "id": "50-privacy",
+      "path": "mockups/desktop-only/blade-monitor-50-privacy.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 257890
+    },
+    {
+      "id": "51-privacy-cleared",
+      "path": "mockups/desktop-only/blade-monitor-51-privacy-cleared.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 277499
+    },
+    {
+      "id": "52-closing",
+      "path": "mockups/desktop-only/blade-monitor-52-closing.png",
+      "width": 1588,
+      "height": 1056,
+      "alpha": true,
+      "bytes": 597495
+    },
+    {
+      "id": "01-hero",
+      "path": "mockups/mobile-only/blade-smartphone-01-hero.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 317376
+    },
+    {
+      "id": "02-hero-transition",
+      "path": "mockups/mobile-only/blade-smartphone-02-hero-transition.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 373240
+    },
+    {
+      "id": "03-hero-front",
+      "path": "mockups/mobile-only/blade-smartphone-03-hero-front.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 378365
+    },
+    {
+      "id": "04-hero-side",
+      "path": "mockups/mobile-only/blade-smartphone-04-hero-side.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 473692
+    },
+    {
+      "id": "05-hero-close",
+      "path": "mockups/mobile-only/blade-smartphone-05-hero-close.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 571241
+    },
+    {
+      "id": "06-hero-blade",
+      "path": "mockups/mobile-only/blade-smartphone-06-hero-blade.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 633883
+    },
+    {
+      "id": "07-hero-haircut",
+      "path": "mockups/mobile-only/blade-smartphone-07-hero-haircut.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 631623
+    },
+    {
+      "id": "08-hero-result",
+      "path": "mockups/mobile-only/blade-smartphone-08-hero-result.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 396362
+    },
+    {
+      "id": "10-about",
+      "path": "mockups/mobile-only/blade-smartphone-10-about.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 319543
+    },
+    {
+      "id": "12-services",
+      "path": "mockups/mobile-only/blade-smartphone-12-services.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 417986
+    },
+    {
+      "id": "13-services-cuts",
+      "path": "mockups/mobile-only/blade-smartphone-13-services-cuts.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 417140
+    },
+    {
+      "id": "14-services-care",
+      "path": "mockups/mobile-only/blade-smartphone-14-services-care.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 399990
+    },
+    {
+      "id": "15-gallery",
+      "path": "mockups/mobile-only/blade-smartphone-15-gallery.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 394523
+    },
+    {
+      "id": "16-gallery-grid",
+      "path": "mockups/mobile-only/blade-smartphone-16-gallery-grid.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 320282
+    },
+    {
+      "id": "17-gallery-lightbox",
+      "path": "mockups/mobile-only/blade-smartphone-17-gallery-lightbox.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 240627
+    },
+    {
+      "id": "18-gallery-next",
+      "path": "mockups/mobile-only/blade-smartphone-18-gallery-next.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 244907
+    },
+    {
+      "id": "19-professionals",
+      "path": "mockups/mobile-only/blade-smartphone-19-professionals.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 397879
+    },
+    {
+      "id": "22-team-photo",
+      "path": "mockups/mobile-only/blade-smartphone-22-team-photo.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 234986
+    },
+    {
+      "id": "23-booking",
+      "path": "mockups/mobile-only/blade-smartphone-23-booking.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 132862
+    },
+    {
+      "id": "24-service-selection",
+      "path": "mockups/mobile-only/blade-smartphone-24-service-selection.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 124567
+    },
+    {
+      "id": "26-professional-auto",
+      "path": "mockups/mobile-only/blade-smartphone-26-professional-auto.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 118462
+    },
+    {
+      "id": "27-professional-selection",
+      "path": "mockups/mobile-only/blade-smartphone-27-professional-selection.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 118392
+    },
+    {
+      "id": "28-calendar",
+      "path": "mockups/mobile-only/blade-smartphone-28-calendar.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 92898
+    },
+    {
+      "id": "29-calendar-next-month",
+      "path": "mockups/mobile-only/blade-smartphone-29-calendar-next-month.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 88622
+    },
+    {
+      "id": "30-unavailable-times",
+      "path": "mockups/mobile-only/blade-smartphone-30-unavailable-times.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 91520
+    },
+    {
+      "id": "31-date-selection",
+      "path": "mockups/mobile-only/blade-smartphone-31-date-selection.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 97946
+    },
+    {
+      "id": "32-time-selection",
+      "path": "mockups/mobile-only/blade-smartphone-32-time-selection.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 95371
+    },
+    {
+      "id": "33-identification-validation",
+      "path": "mockups/mobile-only/blade-smartphone-33-identification-validation.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 90346
+    },
+    {
+      "id": "34-identification",
+      "path": "mockups/mobile-only/blade-smartphone-34-identification.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 95240
+    },
+    {
+      "id": "35-booking-review",
+      "path": "mockups/mobile-only/blade-smartphone-35-booking-review.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 96799
+    },
+    {
+      "id": "37-booking-confirmation",
+      "path": "mockups/mobile-only/blade-smartphone-37-booking-confirmation.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 99194
+    },
+    {
+      "id": "39-booking-reset",
+      "path": "mockups/mobile-only/blade-smartphone-39-booking-reset.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 132862
+    },
+    {
+      "id": "39a-booking-barber-link",
+      "path": "mockups/mobile-only/blade-smartphone-39a-booking-barber-link.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 81690
+    },
+    {
+      "id": "39b-booking-service-link",
+      "path": "mockups/mobile-only/blade-smartphone-39b-booking-service-link.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 118392
+    },
+    {
+      "id": "39c-booking-occupied",
+      "path": "mockups/mobile-only/blade-smartphone-39c-booking-occupied.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 94125
+    },
+    {
+      "id": "40-details",
+      "path": "mockups/mobile-only/blade-smartphone-40-details.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 433773
+    },
+    {
+      "id": "42-spaces",
+      "path": "mockups/mobile-only/blade-smartphone-42-spaces.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 380318
+    },
+    {
+      "id": "44-process",
+      "path": "mockups/mobile-only/blade-smartphone-44-process.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 96962
+    },
+    {
+      "id": "45-reviews",
+      "path": "mockups/mobile-only/blade-smartphone-45-reviews.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 100593
+    },
+    {
+      "id": "46-faq-open",
+      "path": "mockups/mobile-only/blade-smartphone-46-faq-open.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 106563
+    },
+    {
+      "id": "47-booking-banner",
+      "path": "mockups/mobile-only/blade-smartphone-47-booking-banner.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 279179
+    },
+    {
+      "id": "48-location",
+      "path": "mockups/mobile-only/blade-smartphone-48-location.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 195400
+    },
+    {
+      "id": "49-footer",
+      "path": "mockups/mobile-only/blade-smartphone-49-footer.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 100477
+    },
+    {
+      "id": "50-privacy",
+      "path": "mockups/mobile-only/blade-smartphone-50-privacy.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 115800
+    },
+    {
+      "id": "51-privacy-cleared",
+      "path": "mockups/mobile-only/blade-smartphone-51-privacy-cleared.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 131494
+    },
+    {
+      "id": "52-closing",
+      "path": "mockups/mobile-only/blade-smartphone-52-closing.png",
+      "width": 456,
+      "height": 951,
+      "alpha": true,
+      "bytes": 100477
+    }
+  ],
+  "layout": {
+    "viewport": {
+      "width": 2160,
+      "height": 1120
+    },
+    "screens": {
+      "monitor": {
+        "left": 80,
+        "top": 90,
+        "width": 1536,
+        "height": 864,
+        "radius": 7
+      },
+      "smartphone": {
+        "left": 1678,
+        "top": 157,
+        "width": 390,
+        "height": 844,
+        "radius": 26
+      }
+    },
+    "animation": {
+      "holdSeconds": 3,
+      "transitionSeconds": 0.6,
+      "fps": 30,
+      "states": [
+        "01-hero",
+        "02-hero-transition",
+        "08-hero-result",
+        "10-about",
+        "12-services",
+        "17-gallery-lightbox",
+        "19-professionals",
+        "23-booking",
+        "24-service-selection",
+        "27-professional-selection",
+        "28-calendar",
+        "32-time-selection",
+        "34-identification",
+        "35-booking-review",
+        "37-booking-confirmation",
+        "40-details",
+        "42-spaces",
+        "47-booking-banner",
+        "48-location",
+        "49-footer"
+      ]
+    },
+    "desktop": {
+      "origin": {
+        "left": 54,
+        "top": 64,
+        "width": 1588,
+        "height": 1056
+      },
+      "screenLeft": 26,
+      "screenTop": 26
+    },
+    "mobile": {
+      "origin": {
+        "left": 1645,
+        "top": 134,
+        "width": 456,
+        "height": 951
+      },
+      "screenLeft": 33,
+      "screenTop": 23
+    },
+    "captures": [
+      {
+        "id": "01-hero",
+        "title": "Hero após a entrada",
+        "desktop": "screenshots/desktop/blade-desktop-01-hero.png",
+        "mobile": "screenshots/mobile/blade-mobile-01-hero.png"
+      },
+      {
+        "id": "02-hero-transition",
+        "title": "Transição da máquina para a fotografia",
+        "desktop": "screenshots/desktop/blade-desktop-02-hero-transition.png",
+        "mobile": "screenshots/mobile/blade-mobile-02-hero-transition.png"
+      },
+      {
+        "id": "03-hero-front",
+        "title": "Máquina em vista frontal",
+        "desktop": "screenshots/desktop/blade-desktop-03-hero-front.png",
+        "mobile": "screenshots/mobile/blade-mobile-03-hero-front.png"
+      },
+      {
+        "id": "04-hero-side",
+        "title": "Vista lateral",
+        "desktop": "screenshots/desktop/blade-desktop-04-hero-side.png",
+        "mobile": "screenshots/mobile/blade-mobile-04-hero-side.png"
+      },
+      {
+        "id": "05-hero-close",
+        "title": "Detalhe da máquina",
+        "desktop": "screenshots/desktop/blade-desktop-05-hero-close.png",
+        "mobile": "screenshots/mobile/blade-mobile-05-hero-close.png"
+      },
+      {
+        "id": "06-hero-blade",
+        "title": "Macro da lâmina",
+        "desktop": "screenshots/desktop/blade-desktop-06-hero-blade.png",
+        "mobile": "screenshots/mobile/blade-mobile-06-hero-blade.png"
+      },
+      {
+        "id": "07-hero-haircut",
+        "title": "Execução do corte",
+        "desktop": "screenshots/desktop/blade-desktop-07-hero-haircut.png",
+        "mobile": "screenshots/mobile/blade-mobile-07-hero-haircut.png"
+      },
+      {
+        "id": "08-hero-result",
+        "title": "Resultado e assinatura",
+        "desktop": "screenshots/desktop/blade-desktop-08-hero-result.png",
+        "mobile": "screenshots/mobile/blade-mobile-08-hero-result.png"
+      },
+      {
+        "id": "10-about",
+        "title": "Apresentação da marca e salão",
+        "desktop": "screenshots/desktop/blade-desktop-10-about.png",
+        "mobile": "screenshots/mobile/blade-mobile-10-about.png"
+      },
+      {
+        "id": "12-services",
+        "title": "Catálogo, preços e duração",
+        "desktop": "screenshots/desktop/blade-desktop-12-services.png",
+        "mobile": "screenshots/mobile/blade-mobile-12-services.png"
+      },
+      {
+        "id": "13-services-cuts",
+        "title": "Corte, barba e degradê com preços e duração",
+        "desktop": "screenshots/desktop/blade-desktop-13-services-cuts.png",
+        "mobile": "screenshots/mobile/blade-mobile-13-services-cuts.png"
+      },
+      {
+        "id": "14-services-care",
+        "title": "Toalha quente e finalização",
+        "desktop": "screenshots/desktop/blade-desktop-14-services-care.png",
+        "mobile": "screenshots/mobile/blade-mobile-14-services-care.png"
+      },
+      {
+        "id": "15-gallery",
+        "title": "Galeria de cortes e estilos",
+        "desktop": "screenshots/desktop/blade-desktop-15-gallery.png",
+        "mobile": "screenshots/mobile/blade-mobile-15-gallery.png"
+      },
+      {
+        "id": "16-gallery-grid",
+        "title": "Estilos da parte inferior da galeria",
+        "desktop": "screenshots/desktop/blade-desktop-16-gallery-grid.png",
+        "mobile": "screenshots/mobile/blade-mobile-16-gallery-grid.png"
+      },
+      {
+        "id": "17-gallery-lightbox",
+        "title": "Retrato ampliado na galeria",
+        "desktop": "screenshots/desktop/blade-desktop-17-gallery-lightbox.png",
+        "mobile": "screenshots/mobile/blade-mobile-17-gallery-lightbox.png"
+      },
+      {
+        "id": "18-gallery-next",
+        "title": "Segunda foto por navegação na galeria",
+        "desktop": "screenshots/desktop/blade-desktop-18-gallery-next.png",
+        "mobile": "screenshots/mobile/blade-mobile-18-gallery-next.png"
+      },
+      {
+        "id": "19-professionals",
+        "title": "Profissionais e especialidades",
+        "desktop": "screenshots/desktop/blade-desktop-19-professionals.png",
+        "mobile": "screenshots/mobile/blade-mobile-19-professionals.png"
+      },
+      {
+        "id": "22-team-photo",
+        "title": "Retrato da equipe",
+        "desktop": "screenshots/desktop/blade-desktop-22-team-photo.png",
+        "mobile": "screenshots/mobile/blade-mobile-22-team-photo.png"
+      },
+      {
+        "id": "23-booking",
+        "title": "Agendamento e indicadores de etapa",
+        "desktop": "screenshots/desktop/blade-desktop-23-booking.png",
+        "mobile": "screenshots/mobile/blade-mobile-23-booking.png"
+      },
+      {
+        "id": "24-service-selection",
+        "title": "Serviço escolhido com preço e duração",
+        "desktop": "screenshots/desktop/blade-desktop-24-service-selection.png",
+        "mobile": "screenshots/mobile/blade-mobile-24-service-selection.png"
+      },
+      {
+        "id": "26-professional-auto",
+        "title": "Qualquer profissional disponível",
+        "desktop": "screenshots/desktop/blade-desktop-26-professional-auto.png",
+        "mobile": "screenshots/mobile/blade-mobile-26-professional-auto.png"
+      },
+      {
+        "id": "27-professional-selection",
+        "title": "Profissional escolhido",
+        "desktop": "screenshots/desktop/blade-desktop-27-professional-selection.png",
+        "mobile": "screenshots/mobile/blade-mobile-27-professional-selection.png"
+      },
+      {
+        "id": "28-calendar",
+        "title": "Calendário e dias indisponíveis",
+        "desktop": "screenshots/desktop/blade-desktop-28-calendar.png",
+        "mobile": "screenshots/mobile/blade-mobile-28-calendar.png"
+      },
+      {
+        "id": "29-calendar-next-month",
+        "title": "Navegação ao mês seguinte",
+        "desktop": "screenshots/desktop/blade-desktop-29-calendar-next-month.png",
+        "mobile": "screenshots/mobile/blade-mobile-29-calendar-next-month.png"
+      },
+      {
+        "id": "30-unavailable-times",
+        "title": "Horários bloqueados para a primeira data",
+        "desktop": "screenshots/desktop/blade-desktop-30-unavailable-times.png",
+        "mobile": "screenshots/mobile/blade-mobile-30-unavailable-times.png"
+      },
+      {
+        "id": "31-date-selection",
+        "title": "Data escolhida e disponibilidade recalculada",
+        "desktop": "screenshots/desktop/blade-desktop-31-date-selection.png",
+        "mobile": "screenshots/mobile/blade-mobile-31-date-selection.png"
+      },
+      {
+        "id": "32-time-selection",
+        "title": "Horário escolhido e horários indisponíveis",
+        "desktop": "screenshots/desktop/blade-desktop-32-time-selection.png",
+        "mobile": "screenshots/mobile/blade-mobile-32-time-selection.png"
+      },
+      {
+        "id": "33-identification-validation",
+        "title": "Validação dos dados do cliente",
+        "desktop": "screenshots/desktop/blade-desktop-33-identification-validation.png",
+        "mobile": "screenshots/mobile/blade-mobile-33-identification-validation.png"
+      },
+      {
+        "id": "34-identification",
+        "title": "Identificação preenchida com dados fictícios",
+        "desktop": "screenshots/desktop/blade-desktop-34-identification.png",
+        "mobile": "screenshots/mobile/blade-mobile-34-identification.png"
+      },
+      {
+        "id": "35-booking-review",
+        "title": "Revisão do agendamento",
+        "desktop": "screenshots/desktop/blade-desktop-35-booking-review.png",
+        "mobile": "screenshots/mobile/blade-mobile-35-booking-review.png"
+      },
+      {
+        "id": "37-booking-confirmation",
+        "title": "Confirmação com referência, data e valor",
+        "desktop": "screenshots/desktop/blade-desktop-37-booking-confirmation.png",
+        "mobile": "screenshots/mobile/blade-mobile-37-booking-confirmation.png"
+      },
+      {
+        "id": "39-booking-reset",
+        "title": "Agenda reiniciada após a confirmação",
+        "desktop": "screenshots/desktop/blade-desktop-39-booking-reset.png",
+        "mobile": "screenshots/mobile/blade-mobile-39-booking-reset.png"
+      },
+      {
+        "id": "39a-booking-barber-link",
+        "title": "Atalho da equipe com Rafael pré-selecionado",
+        "desktop": "screenshots/desktop/blade-desktop-39a-booking-barber-link.png",
+        "mobile": "screenshots/mobile/blade-mobile-39a-booking-barber-link.png"
+      },
+      {
+        "id": "39b-booking-service-link",
+        "title": "Atalho de serviço e profissional preservado",
+        "desktop": "screenshots/desktop/blade-desktop-39b-booking-service-link.png",
+        "mobile": "screenshots/mobile/blade-mobile-39b-booking-service-link.png"
+      },
+      {
+        "id": "39c-booking-occupied",
+        "title": "Horário anterior bloqueado após recarregar",
+        "desktop": "screenshots/desktop/blade-desktop-39c-booking-occupied.png",
+        "mobile": "screenshots/mobile/blade-mobile-39c-booking-occupied.png"
+      },
+      {
+        "id": "40-details",
+        "title": "Ferramentas, produtos e atendimento",
+        "desktop": "screenshots/desktop/blade-desktop-40-details.png",
+        "mobile": "screenshots/mobile/blade-mobile-40-details.png"
+      },
+      {
+        "id": "42-spaces",
+        "title": "Ambientes, recepção e estação",
+        "desktop": "screenshots/desktop/blade-desktop-42-spaces.png",
+        "mobile": "screenshots/mobile/blade-mobile-42-spaces.png"
+      },
+      {
+        "id": "44-process",
+        "title": "Como agendar em quatro passos",
+        "desktop": "screenshots/desktop/blade-desktop-44-process.png",
+        "mobile": "screenshots/mobile/blade-mobile-44-process.png"
+      },
+      {
+        "id": "45-reviews",
+        "title": "Avaliações ilustrativas",
+        "desktop": "screenshots/desktop/blade-desktop-45-reviews.png",
+        "mobile": "screenshots/mobile/blade-mobile-45-reviews.png"
+      },
+      {
+        "id": "46-faq-open",
+        "title": "Resposta sobre a escolha de barbeiro",
+        "desktop": "screenshots/desktop/blade-desktop-46-faq-open.png",
+        "mobile": "screenshots/mobile/blade-mobile-46-faq-open.png"
+      },
+      {
+        "id": "47-booking-banner",
+        "title": "Chamada final para agendar",
+        "desktop": "screenshots/desktop/blade-desktop-47-booking-banner.png",
+        "mobile": "screenshots/mobile/blade-mobile-47-booking-banner.png"
+      },
+      {
+        "id": "48-location",
+        "title": "Ribeirão Preto e Google Maps",
+        "desktop": "screenshots/desktop/blade-desktop-48-location.png",
+        "mobile": "screenshots/mobile/blade-mobile-48-location.png"
+      },
+      {
+        "id": "49-footer",
+        "title": "Rodapé, horários e acesso à política de privacidade",
+        "desktop": "screenshots/desktop/blade-desktop-49-footer.png",
+        "mobile": "screenshots/mobile/blade-mobile-49-footer.png"
+      },
+      {
+        "id": "50-privacy",
+        "title": "Página de política de privacidade",
+        "desktop": "screenshots/desktop/blade-desktop-50-privacy.png",
+        "mobile": "screenshots/mobile/blade-mobile-50-privacy.png"
+      },
+      {
+        "id": "51-privacy-cleared",
+        "title": "Limpeza local confirmada",
+        "desktop": "screenshots/desktop/blade-desktop-51-privacy-cleared.png",
+        "mobile": "screenshots/mobile/blade-mobile-51-privacy-cleared.png"
+      },
+      {
+        "id": "52-closing",
+        "title": "Horários e créditos da Cypher Sistemas",
+        "desktop": "screenshots/desktop/blade-desktop-52-closing.png",
+        "mobile": "screenshots/mobile/blade-mobile-52-closing.png"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "path": "videos/blade-desktop.mp4",
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 3881,
+      "duration": 129.366667,
+      "bytes": 25944145,
+      "timingError": 3.333333467026023e-7,
+      "audio": false,
+      "black": [],
+      "fullyDecoded": true,
+      "alpha": false,
+      "playback": {
+        "path": "videos/blade-desktop.mp4",
+        "browser": "158.0.8127.107",
+        "duration": 129.366667,
+        "lastTime": 129.366667,
+        "width": 1920,
+        "height": 1080,
+        "rate": 3.25,
+        "ended": true,
+        "totalVideoFrames": 3881,
+        "droppedVideoFrames": 1503,
+        "events": [
+          {
+            "type": "waiting",
+            "seconds": 0.5352
+          },
+          {
+            "type": "ended",
+            "seconds": 129.366667
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "01-cinema",
+          "title": "Entrada e sequência cinematográfica",
+          "frames": 543,
+          "timestamp": 0
+        },
+        {
+          "id": "02-commercial",
+          "title": "A BLADE, catálogo, galeria e profissionais",
+          "frames": 763,
+          "timestamp": 18.1
+        },
+        {
+          "id": "03-services",
+          "title": "Acesso e seleção de serviço",
+          "frames": 196,
+          "timestamp": 43.53333333333333
+        },
+        {
+          "id": "04-professional",
+          "title": "Escolha de profissional e seleção automática",
+          "frames": 101,
+          "timestamp": 50.06666666666667
+        },
+        {
+          "id": "05-calendar",
+          "title": "Calendário, disponibilidade e horário",
+          "frames": 242,
+          "timestamp": 53.43333333333333
+        },
+        {
+          "id": "06-identification",
+          "title": "Identificação, validação e preenchimento",
+          "frames": 214,
+          "timestamp": 61.5
+        },
+        {
+          "id": "07-review",
+          "title": "Revisão, retorno e preservação das seleções",
+          "frames": 120,
+          "timestamp": 68.63333333333334
+        },
+        {
+          "id": "08-confirmation",
+          "title": "Confirmação da simulação",
+          "frames": 132,
+          "timestamp": 72.63333333333334
+        },
+        {
+          "id": "08b-occupancy",
+          "title": "Atalhos de agendamento e ocupação após recarregar",
+          "frames": 388,
+          "timestamp": 77.03333333333333
+        },
+        {
+          "id": "09-experience",
+          "title": "Diferenciais, ambientes, funcionamento, avaliações e FAQ",
+          "frames": 590,
+          "timestamp": 89.96666666666667
+        },
+        {
+          "id": "10-location",
+          "title": "Localização, horários e rodapé",
+          "frames": 215,
+          "timestamp": 109.63333333333334
+        },
+        {
+          "id": "11-privacy",
+          "title": "Política de privacidade e limpeza da ocupação local",
+          "frames": 151,
+          "timestamp": 116.8
+        },
+        {
+          "id": "12-closing",
+          "title": "Retorno à BLADE e encerramento",
+          "frames": 226,
+          "timestamp": 121.83333333333333
+        }
+      ],
+      "scenes": [
+        {
+          "id": "01-hero",
+          "title": "Hero após a entrada",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 38,
+          "scroll": 0,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 1.2666666666666666
+        },
+        {
+          "id": "02-hero-transition",
+          "title": "Transição da máquina para a fotografia",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 200,
+          "scroll": 697,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 6.666666666666667
+        },
+        {
+          "id": "03-hero-front",
+          "title": "Máquina em vista frontal",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 238,
+          "scroll": 970,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 7.933333333333334
+        },
+        {
+          "id": "04-hero-side",
+          "title": "Vista lateral",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 273,
+          "scroll": 1249,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 9.1
+        },
+        {
+          "id": "05-hero-close",
+          "title": "Detalhe da máquina",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 313,
+          "scroll": 1616,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 10.433333333333334
+        },
+        {
+          "id": "06-hero-blade",
+          "title": "Macro da lâmina",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 366,
+          "scroll": 2126,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 12.2
+        },
+        {
+          "id": "07-hero-haircut",
+          "title": "Execução do corte",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 417,
+          "scroll": 2586,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 13.9
+        },
+        {
+          "id": "08-hero-result",
+          "title": "Resultado e assinatura",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 495,
+          "scroll": 3402,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 16.5
+        },
+        {
+          "id": "10-about",
+          "title": "Apresentação da marca e salão",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 54,
+          "scroll": 4510,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 19.9
+        },
+        {
+          "id": "12-services",
+          "title": "Catálogo, preços e duração",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 154,
+          "scroll": 5420,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 23.233333333333334
+        },
+        {
+          "id": "14-services-care",
+          "title": "Toalha quente e finalização",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 267,
+          "scroll": 6627,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 27
+        },
+        {
+          "id": "15-gallery",
+          "title": "Galeria de cortes e estilos",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 377,
+          "scroll": 7781,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 30.666666666666668
+        },
+        {
+          "id": "17-gallery-lightbox",
+          "title": "Retrato ampliado na galeria",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 431,
+          "scroll": 7781,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 32.46666666666667
+        },
+        {
+          "id": "18-gallery-next",
+          "title": "Segunda foto por navegação na galeria",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 482,
+          "scroll": 7781,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 34.166666666666664
+        },
+        {
+          "id": "19-professionals",
+          "title": "Profissionais e especialidades",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 600,
+          "scroll": 9346,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 38.1
+        },
+        {
+          "id": "22-team-photo",
+          "title": "Retrato da equipe",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 709,
+          "scroll": 10469,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 41.733333333333334
+        },
+        {
+          "id": "23-booking",
+          "title": "Agendamento e indicadores de etapa",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": 62,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 45.6
+        },
+        {
+          "id": "24-service-selection",
+          "title": "Serviço escolhido com preço e duração",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": 152,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 48.6
+        },
+        {
+          "id": "26-professional-auto",
+          "title": "Qualquer profissional disponível",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": 0,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 50.06666666666667
+        },
+        {
+          "id": "27-professional-selection",
+          "title": "Profissional escolhido",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": 47,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 51.63333333333333
+        },
+        {
+          "id": "28-calendar",
+          "title": "Calendário e dias indisponíveis",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 0,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 53.43333333333333
+        },
+        {
+          "id": "29-calendar-next-month",
+          "title": "Navegação ao mês seguinte",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 48,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 55.03333333333333
+        },
+        {
+          "id": "30-unavailable-times",
+          "title": "Horários bloqueados para a primeira data",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 90,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 56.43333333333333
+        },
+        {
+          "id": "31-date-selection",
+          "title": "Data escolhida e disponibilidade recalculada",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 135,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 57.93333333333333
+        },
+        {
+          "id": "32-time-selection",
+          "title": "Horário escolhido e horários indisponíveis",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 182,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 59.5
+        },
+        {
+          "id": "33-identification-validation",
+          "title": "Validação dos dados do cliente",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": 23,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 62.266666666666666
+        },
+        {
+          "id": "34-identification",
+          "title": "Identificação preenchida com dados fictícios",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": 154,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 66.63333333333334
+        },
+        {
+          "id": "35-booking-review",
+          "title": "Revisão do agendamento",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "07-review",
+          "frame": 0,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 68.63333333333334
+        },
+        {
+          "id": "37-booking-confirmation",
+          "title": "Confirmação com referência, data e valor",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": 0,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 72.63333333333334
+        },
+        {
+          "id": "39-booking-reset",
+          "title": "Agenda reiniciada após a confirmação",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": 99,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 75.93333333333334
+        },
+        {
+          "id": "39a-booking-barber-link",
+          "title": "Atalho da equipe com Rafael pré-selecionado",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": 142,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 81.76666666666667
+        },
+        {
+          "id": "39b-booking-service-link",
+          "title": "Atalho de serviço e profissional preservado",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": 269,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 86
+        },
+        {
+          "id": "39c-booking-occupied",
+          "title": "Horário anterior bloqueado após recarregar",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": 316,
+          "scroll": 11732,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 87.56666666666666
+        },
+        {
+          "id": "40-details",
+          "title": "Ferramentas, produtos e atendimento",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 44,
+          "scroll": 12608,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 91.43333333333334
+        },
+        {
+          "id": "42-spaces",
+          "title": "Ambientes, recepção e estação",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 154,
+          "scroll": 13757,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 95.1
+        },
+        {
+          "id": "44-process",
+          "title": "Como agendar em quatro passos",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 262,
+          "scroll": 14851,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 98.7
+        },
+        {
+          "id": "45-reviews",
+          "title": "Avaliações ilustrativas",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 350,
+          "scroll": 15509,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 101.63333333333334
+        },
+        {
+          "id": "46-faq-open",
+          "title": "Resposta sobre a escolha de barbeiro",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 442,
+          "scroll": 16254,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 104.7
+        },
+        {
+          "id": "47-booking-banner",
+          "title": "Chamada final para agendar",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 536,
+          "scroll": 16894,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 107.83333333333333
+        },
+        {
+          "id": "48-location",
+          "title": "Ribeirão Preto e Google Maps",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": 39,
+          "scroll": 17660,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 110.93333333333334
+        },
+        {
+          "id": "49-footer",
+          "title": "Rodapé, horários e acesso à política de privacidade",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": 152,
+          "scroll": 18043,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 114.7
+        },
+        {
+          "id": "50-privacy",
+          "title": "Página de política de privacidade",
+          "file": null,
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": 0,
+          "scroll": 0,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 116.8
+        },
+        {
+          "id": "51-privacy-cleared",
+          "title": "Limpeza local confirmada",
+          "file": null,
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": 101,
+          "scroll": 1088,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 120.16666666666667
+        },
+        {
+          "id": "52-closing",
+          "title": "Horários e créditos da Cypher Sistemas",
+          "file": null,
+          "url": "/#localizacao",
+          "chapter": "12-closing",
+          "frame": 145,
+          "scroll": 18043,
+          "viewport": [
+            1920,
+            1080,
+            1
+          ],
+          "timestamp": 126.66666666666667
+        }
+      ]
+    },
+    {
+      "path": "videos/blade-mobile.mp4",
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "width": 1170,
+      "height": 2532,
+      "fps": "30/1",
+      "frames": 5083,
+      "duration": 169.433333,
+      "bytes": 61870529,
+      "timingError": 3.333333467026023e-7,
+      "audio": false,
+      "black": [],
+      "fullyDecoded": true,
+      "alpha": false,
+      "playback": {
+        "path": "videos/blade-mobile.mp4",
+        "browser": "158.0.8127.107",
+        "duration": 169.433333,
+        "lastTime": 169.433333,
+        "width": 1170,
+        "height": 2532,
+        "rate": 3.25,
+        "ended": true,
+        "totalVideoFrames": 5083,
+        "droppedVideoFrames": 1955,
+        "events": [
+          {
+            "type": "ended",
+            "seconds": 169.433333
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "01-cinema",
+          "title": "Entrada e sequência cinematográfica",
+          "frames": 543,
+          "timestamp": 0
+        },
+        {
+          "id": "02-commercial",
+          "title": "A BLADE, catálogo, galeria e profissionais",
+          "frames": 1270,
+          "timestamp": 18.1
+        },
+        {
+          "id": "03-services",
+          "title": "Acesso e seleção de serviço",
+          "frames": 269,
+          "timestamp": 60.43333333333333
+        },
+        {
+          "id": "04-professional",
+          "title": "Escolha de profissional e seleção automática",
+          "frames": 143,
+          "timestamp": 69.4
+        },
+        {
+          "id": "05-calendar",
+          "title": "Calendário, disponibilidade e horário",
+          "frames": 313,
+          "timestamp": 74.16666666666667
+        },
+        {
+          "id": "06-identification",
+          "title": "Identificação, validação e preenchimento",
+          "frames": 237,
+          "timestamp": 84.6
+        },
+        {
+          "id": "07-review",
+          "title": "Revisão, retorno e preservação das seleções",
+          "frames": 214,
+          "timestamp": 92.5
+        },
+        {
+          "id": "08-confirmation",
+          "title": "Confirmação da simulação",
+          "frames": 232,
+          "timestamp": 99.63333333333334
+        },
+        {
+          "id": "08b-occupancy",
+          "title": "Atalhos de agendamento e ocupação após recarregar",
+          "frames": 445,
+          "timestamp": 107.36666666666666
+        },
+        {
+          "id": "09-experience",
+          "title": "Diferenciais, ambientes, funcionamento, avaliações e FAQ",
+          "frames": 722,
+          "timestamp": 122.2
+        },
+        {
+          "id": "10-location",
+          "title": "Localização, horários e rodapé",
+          "frames": 223,
+          "timestamp": 146.26666666666668
+        },
+        {
+          "id": "11-privacy",
+          "title": "Política de privacidade e limpeza da ocupação local",
+          "frames": 196,
+          "timestamp": 153.7
+        },
+        {
+          "id": "12-closing",
+          "title": "Retorno à BLADE e encerramento",
+          "frames": 276,
+          "timestamp": 160.23333333333332
+        }
+      ],
+      "scenes": [
+        {
+          "id": "01-hero",
+          "title": "Hero após a entrada",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 38,
+          "scroll": 0,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 1.2666666666666666
+        },
+        {
+          "id": "02-hero-transition",
+          "title": "Transição da máquina para a fotografia",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 200,
+          "scroll": 389,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 6.666666666666667
+        },
+        {
+          "id": "03-hero-front",
+          "title": "Máquina em vista frontal",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 238,
+          "scroll": 541,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 7.933333333333334
+        },
+        {
+          "id": "04-hero-side",
+          "title": "Vista lateral",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 273,
+          "scroll": 697,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 9.1
+        },
+        {
+          "id": "05-hero-close",
+          "title": "Detalhe da máquina",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 313,
+          "scroll": 902,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 10.433333333333334
+        },
+        {
+          "id": "06-hero-blade",
+          "title": "Macro da lâmina",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 366,
+          "scroll": 1187,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 12.2
+        },
+        {
+          "id": "07-hero-haircut",
+          "title": "Execução do corte",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 417,
+          "scroll": 1443,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 13.9
+        },
+        {
+          "id": "08-hero-result",
+          "title": "Resultado e assinatura",
+          "file": null,
+          "url": "/",
+          "chapter": "01-cinema",
+          "frame": 495,
+          "scroll": 1899,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 16.5
+        },
+        {
+          "id": "09-mobile-menu",
+          "title": "Menu mobile aberto",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 10,
+          "scroll": 1899,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 18.433333333333334
+        },
+        {
+          "id": "10-about",
+          "title": "Apresentação da marca e salão",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 109,
+          "scroll": 2722,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 21.733333333333334
+        },
+        {
+          "id": "11-about-copy",
+          "title": "Identidade e proposta da barbearia",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 181,
+          "scroll": 3018,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 24.133333333333333
+        },
+        {
+          "id": "12-services",
+          "title": "Catálogo, preços e duração",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 268,
+          "scroll": 3639,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 27.033333333333335
+        },
+        {
+          "id": "13-services-cuts",
+          "title": "Corte degradê e Corte + barba",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 399,
+          "scroll": 5260,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 31.4
+        },
+        {
+          "id": "14-services-care",
+          "title": "Toalha quente e finalização",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 522,
+          "scroll": 6697,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 35.5
+        },
+        {
+          "id": "15-gallery",
+          "title": "Galeria de cortes e estilos",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 650,
+          "scroll": 8258,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 39.766666666666666
+        },
+        {
+          "id": "16-gallery-grid",
+          "title": "Estilos da parte inferior da galeria",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 727,
+          "scroll": 8647,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 42.333333333333336
+        },
+        {
+          "id": "17-gallery-lightbox",
+          "title": "Retrato ampliado na galeria",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 807,
+          "scroll": 8178,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 45
+        },
+        {
+          "id": "18-gallery-next",
+          "title": "Segunda foto por navegação na galeria",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 858,
+          "scroll": 8178,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 46.7
+        },
+        {
+          "id": "19-professionals",
+          "title": "Profissionais e especialidades",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 962,
+          "scroll": 9241,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 50.166666666666664
+        },
+        {
+          "id": "20-team-lucas",
+          "title": "Lucas e estilos modernos",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 1051,
+          "scroll": 9919,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 53.13333333333333
+        },
+        {
+          "id": "21-team-andre",
+          "title": "André, barba e acabamento",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 1133,
+          "scroll": 10438,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 55.86666666666667
+        },
+        {
+          "id": "22-team-photo",
+          "title": "Retrato da equipe",
+          "file": null,
+          "url": "/",
+          "chapter": "02-commercial",
+          "frame": 1216,
+          "scroll": 10978,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 58.63333333333333
+        },
+        {
+          "id": "23-booking",
+          "title": "Agendamento e indicadores de etapa",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": 40,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 61.766666666666666
+        },
+        {
+          "id": "24-service-selection",
+          "title": "Serviço escolhido com preço e duração",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": 149,
+          "scroll": 11913,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 65.4
+        },
+        {
+          "id": "25-mobile-summary",
+          "title": "Resumo responsivo e valor total",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "03-services",
+          "frame": 215,
+          "scroll": 12290,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 67.6
+        },
+        {
+          "id": "26-professional-auto",
+          "title": "Qualquer profissional disponível",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": 42,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 70.8
+        },
+        {
+          "id": "27-professional-selection",
+          "title": "Profissional escolhido",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "04-professional",
+          "frame": 89,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 72.36666666666666
+        },
+        {
+          "id": "28-calendar",
+          "title": "Calendário e dias indisponíveis",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 0,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 74.16666666666667
+        },
+        {
+          "id": "29-calendar-next-month",
+          "title": "Navegação ao mês seguinte",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 48,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 75.76666666666667
+        },
+        {
+          "id": "30-unavailable-times",
+          "title": "Horários bloqueados para a primeira data",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 114,
+          "scroll": 12024,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 77.96666666666667
+        },
+        {
+          "id": "31-date-selection",
+          "title": "Data escolhida e disponibilidade recalculada",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 183,
+          "scroll": 11597,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 80.26666666666667
+        },
+        {
+          "id": "32-time-selection",
+          "title": "Horário escolhido e horários indisponíveis",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "05-calendar",
+          "frame": 253,
+          "scroll": 12004,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 82.6
+        },
+        {
+          "id": "33-identification-validation",
+          "title": "Validação dos dados do cliente",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": 46,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 86.13333333333334
+        },
+        {
+          "id": "34-identification",
+          "title": "Identificação preenchida com dados fictícios",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "06-identification",
+          "frame": 177,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 90.5
+        },
+        {
+          "id": "35-booking-review",
+          "title": "Revisão do agendamento",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "07-review",
+          "frame": 0,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 92.5
+        },
+        {
+          "id": "36-review-client",
+          "title": "Identificação e observações na revisão",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "07-review",
+          "frame": 83,
+          "scroll": 12001,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 95.26666666666667
+        },
+        {
+          "id": "37-booking-confirmation",
+          "title": "Confirmação com referência, data e valor",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": 0,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 99.63333333333334
+        },
+        {
+          "id": "38-confirmation-actions",
+          "title": "Nova simulação e estado do WhatsApp",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": 125,
+          "scroll": 12067,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 103.8
+        },
+        {
+          "id": "39-booking-reset",
+          "title": "Agenda reiniciada após a confirmação",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08-confirmation",
+          "frame": 199,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 106.26666666666667
+        },
+        {
+          "id": "39a-booking-barber-link",
+          "title": "Atalho da equipe com Rafael pré-selecionado",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": 175,
+          "scroll": 12251,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 113.2
+        },
+        {
+          "id": "39b-booking-service-link",
+          "title": "Atalho de serviço e profissional preservado",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": 302,
+          "scroll": 11596,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 117.43333333333334
+        },
+        {
+          "id": "39c-booking-occupied",
+          "title": "Horário anterior bloqueado após recarregar",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "08b-occupancy",
+          "frame": 373,
+          "scroll": 12026,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 119.8
+        },
+        {
+          "id": "40-details",
+          "title": "Ferramentas, produtos e atendimento",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 61,
+          "scroll": 12850,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 124.23333333333333
+        },
+        {
+          "id": "41-details-chair",
+          "title": "Cadeira e atendimento personalizado",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 160,
+          "scroll": 13741,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 127.53333333333333
+        },
+        {
+          "id": "42-spaces",
+          "title": "Ambientes, recepção e estação",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 242,
+          "scroll": 14247,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 130.26666666666668
+        },
+        {
+          "id": "43-spaces-facade",
+          "title": "Fachada da barbearia",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 322,
+          "scroll": 14705,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 132.93333333333334
+        },
+        {
+          "id": "44-process",
+          "title": "Como agendar em quatro passos",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 395,
+          "scroll": 15015,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 135.36666666666667
+        },
+        {
+          "id": "45-reviews",
+          "title": "Avaliações ilustrativas",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 478,
+          "scroll": 15545,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 138.13333333333333
+        },
+        {
+          "id": "46-faq-open",
+          "title": "Resposta sobre a escolha de barbeiro",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 570,
+          "scroll": 16286,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 141.2
+        },
+        {
+          "id": "47-booking-banner",
+          "title": "Chamada final para agendar",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "09-experience",
+          "frame": 668,
+          "scroll": 17021,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 144.46666666666667
+        },
+        {
+          "id": "48-location",
+          "title": "Ribeirão Preto e Google Maps",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": 32,
+          "scroll": 17614,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 147.33333333333334
+        },
+        {
+          "id": "49-footer",
+          "title": "Rodapé, horários e acesso à política de privacidade",
+          "file": null,
+          "url": "/#agendamento",
+          "chapter": "10-location",
+          "frame": 160,
+          "scroll": 18442,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 151.6
+        },
+        {
+          "id": "50-privacy",
+          "title": "Página de política de privacidade",
+          "file": null,
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": 0,
+          "scroll": 0,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 153.7
+        },
+        {
+          "id": "51-privacy-cleared",
+          "title": "Limpeza local confirmada",
+          "file": null,
+          "url": "/privacidade/",
+          "chapter": "11-privacy",
+          "frame": 146,
+          "scroll": 1978,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 158.56666666666666
+        },
+        {
+          "id": "52-closing",
+          "title": "Horários e créditos da Cypher Sistemas",
+          "file": null,
+          "url": "/#localizacao",
+          "chapter": "12-closing",
+          "frame": 195,
+          "scroll": 18442,
+          "viewport": [
+            390,
+            844,
+            3
+          ],
+          "timestamp": 166.73333333333332
+        }
+      ]
+    },
+    {
+      "path": "animations/blade-showcase-animated.mp4",
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "width": 2160,
+      "height": 1120,
+      "fps": "30/1",
+      "frames": 2160,
+      "duration": 72,
+      "bytes": 8985483,
+      "timingError": 3.333333467026023e-7,
+      "audio": false,
+      "black": [],
+      "fullyDecoded": true,
+      "alpha": false,
+      "playback": {
+        "path": "animations/blade-showcase-animated.mp4",
+        "browser": "158.0.8127.107",
+        "duration": 72,
+        "lastTime": 72,
+        "width": 2160,
+        "height": 1120,
+        "rate": 3.25,
+        "ended": true,
+        "totalVideoFrames": 2160,
+        "droppedVideoFrames": 832,
+        "events": [
+          {
+            "type": "ended",
+            "seconds": 72
+          }
+        ]
+      }
+    },
+    {
+      "path": "animations/blade-showcase-animated-transparent.webm",
+      "codec": "vp9",
+      "pixelFormat": "yuv420p",
+      "width": 2160,
+      "height": 1120,
+      "fps": "30/1",
+      "frames": 2160,
+      "duration": 72,
+      "bytes": 16125855,
+      "timingError": 0.00033333333334439885,
+      "audio": false,
+      "black": [],
+      "fullyDecoded": true,
+      "alpha": true,
+      "playback": {
+        "path": "animations/blade-showcase-animated-transparent.webm",
+        "browser": "158.0.8127.107",
+        "duration": 72,
+        "lastTime": 72,
+        "width": 2160,
+        "height": 1120,
+        "rate": 3.25,
+        "ended": true,
+        "totalVideoFrames": 2160,
+        "droppedVideoFrames": 831,
+        "events": [
+          {
+            "type": "ended",
+            "seconds": 72
+          }
+        ]
+      }
+    }
+  ],
+  "normalRate": [
+    {
+      "path": "videos/blade-desktop.mp4",
+      "browser": "158.0.8127.107",
+      "duration": 129.366667,
+      "lastTime": 12.2459,
+      "width": 1920,
+      "height": 1080,
+      "rate": 1,
+      "ended": false,
+      "totalVideoFrames": 372,
+      "droppedVideoFrames": 1,
+      "events": []
+    },
+    {
+      "path": "videos/blade-mobile.mp4",
+      "browser": "158.0.8127.107",
+      "duration": 169.433333,
+      "lastTime": 12.2587,
+      "width": 1170,
+      "height": 2532,
+      "rate": 1,
+      "ended": false,
+      "totalVideoFrames": 373,
+      "droppedVideoFrames": 0,
+      "events": []
+    }
+  ],
+  "loop": {
+    "frames": [
+      {
+        "id": "01-hero",
+        "changedPixels": 1611650,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "02-hero-transition",
+        "changedPixels": 1646067,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "08-hero-result",
+        "changedPixels": 1631601,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "10-about",
+        "changedPixels": 1465873,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "12-services",
+        "changedPixels": 1654351,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "17-gallery-lightbox",
+        "changedPixels": 1652951,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "19-professionals",
+        "changedPixels": 1381109,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "23-booking",
+        "changedPixels": 268710,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "24-service-selection",
+        "changedPixels": 554099,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "27-professional-selection",
+        "changedPixels": 555707,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "28-calendar",
+        "changedPixels": 196127,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "32-time-selection",
+        "changedPixels": 387847,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "34-identification",
+        "changedPixels": 373289,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "35-booking-review",
+        "changedPixels": 323800,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "37-booking-confirmation",
+        "changedPixels": 1316759,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "40-details",
+        "changedPixels": 1639826,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "42-spaces",
+        "changedPixels": 1315759,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "47-booking-banner",
+        "changedPixels": 1347501,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "48-location",
+        "changedPixels": 1341676,
+        "changedOutsideScreens": 0
+      },
+      {
+        "id": "49-footer",
+        "changedPixels": 1653736,
+        "changedOutsideScreens": 0
+      }
+    ],
+    "loopCloses": true,
+    "webm": {
+      "backgroundAlpha": 0,
+      "screenAlpha": 255
+    }
+  },
+  "sourcePreserved": true
+}
